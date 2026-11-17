@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-17",
+  "source_commit": "361196643ae6002ddac47c58adc0eef05b502d0c",
+  "source_hashes_checked": 404,
+  "local_links_checked": 70,
+  "files_checked": 425,
+  "total_bytes": 14689232,
+  "largest_file_bytes": 5850523,
+  "images": [
+    {
+      "path": "media/gameplay.gif",
+      "width": 288,
+      "height": 512,
+      "frames": 70
+    },
+    {
+      "path": "media/sharp-piercing.gif",
+      "width": 288,
+      "height": 512,
+      "frames": 50
+    },
+    {
+      "path": "media/images/current-ui.png",
+      "width": 576,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "path": "media/images/early-ui.png",
+      "width": 450,
+      "height": 800,
+      "frames": 1
+    },
+    {
+      "path": "media/images/middle-ui.png",
+      "width": 450,
+      "height": 800,
+      "frames": 1
+    },
+    {
+      "path": "media/images/priority-after.jpg",
+      "width": 450,
+      "height": 800,
+      "frames": 1
+    },
+    {
+      "path": "media/images/priority-before.jpg",
+      "width": 450,
+      "height": 800,
+      "frames": 1
+    },
+    {
+      "path": "media/images/recipe-examples-four.png",
+      "width": 1535,
+      "height": 724,
+      "frames": 1
+    },
+    {
+      "path": "media/images/sketch-display.jpg",
+      "width": 3024,
+      "height": 4032,
+      "frames": 1
+    },
+    {
+      "path": "media/images/student-throw-frames.png",
+      "width": 1774,
+      "height": 887,
+      "frames": 1
+    },
+    {
+      "path": "media/images/title-screen.png",
+      "width": 941,
+      "height": 1672,
+      "frames": 1
+    }
+  ],
+  "public_sites": [
+    {
+      "url": "https://student-raiser-encyclopedia-rd9lqd.rlatjr8362.chatgpt.site/",
+      "hosting_status": "active",
+      "access_mode": "public",
+      "latest_version": 6
+    },
+    {
+      "url": "https://student-raiser-presentation-20261112.rlatjr8362.chatgpt.site/",
+      "hosting_status": "active",
+      "access_mode": "public",
+      "latest_version": 2
+    }
+  ],
+  "site_verification": "Hosting metadata checked with Sites connector. Direct HTTP requests returned 403; no new browser gameplay test claimed.",
+  "rules": [
+    {
+      "name": "priority",
+      "output": "PASS 2924170 priority move/preview/boundary checks.",
+      "exit_code": 0
+    },
+    {
+      "name": "account-policy",
+      "output": "PASS: 16 automatic login sync policy cases.",
+      "exit_code": 0
+    }
+  ],
+  "node_account_server": {
+    "command": "node --test tests/server.test.mjs tests/coupons.test.mjs tests/web-bridge.test.mjs",
+    "tests": 18,
+    "passed": 18,
+    "failed": 0
+  },
+  "limits": [
+    "source snapshot, not a standalone Unity build",
+    "no live OAuth or operational database used",
+    "account scene execution and newer deployment pending"
+  ],
+  "errors": []
+}

@@ -1,0 +1,9 @@
+* text=auto
+*.md text eol=lf
+*.cs text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.meta text eol=lf
+*.png binary
+*.jpg binary
+*.gif binary

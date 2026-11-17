@@ -1,0 +1,1 @@
+PASS: 16 automatic login sync policy cases.

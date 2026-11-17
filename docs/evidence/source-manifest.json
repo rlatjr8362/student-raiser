@@ -1,0 +1,2430 @@
+{
+  "source_commit": "361196643ae6002ddac47c58adc0eef05b502d0c",
+  "snapshot_date": "2026-11-17",
+  "files": [
+    {
+      "source": "StudentRaiser/Assets/Editor/AccountAndroidApkBuild.cs",
+      "path": "src/StudentRaiser/Assets/Editor/AccountAndroidApkBuild.cs",
+      "sha256": "7e3d595dba29c98f2339767e92a1492a83594d3c0cf49a31b19ae984c659c149",
+      "normalized_sha256": "7e3d595dba29c98f2339767e92a1492a83594d3c0cf49a31b19ae984c659c149"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/AccountAndroidApkBuild.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/AccountAndroidApkBuild.cs.meta",
+      "sha256": "f0a1d16e704804016f2727bad09b42f9451945af8f06168355a33f2543079996",
+      "normalized_sha256": "f0a1d16e704804016f2727bad09b42f9451945af8f06168355a33f2543079996"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/AndroidApkBuild.cs",
+      "path": "src/StudentRaiser/Assets/Editor/AndroidApkBuild.cs",
+      "sha256": "2a23a96f8ad4bce722eacb6374021923a9975111df281077bdfd26a10a46e2eb",
+      "normalized_sha256": "2a23a96f8ad4bce722eacb6374021923a9975111df281077bdfd26a10a46e2eb"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/AndroidApkBuild.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/AndroidApkBuild.cs.meta",
+      "sha256": "e9f485f2ec20fcd86e6dec13667f009d57d62afaf85d0419022826412dc9634a",
+      "normalized_sha256": "9a353dc97e2df902b6680cb1f563139d65c498e10ceef75af25e7619650c13d4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/BossChasePrototypeTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/BossChasePrototypeTools.cs",
+      "sha256": "8827aca304b3847f690e01f0e6b7df26623f0f2a032f35cd29dfce5b856a6258",
+      "normalized_sha256": "8827aca304b3847f690e01f0e6b7df26623f0f2a032f35cd29dfce5b856a6258"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/BossChasePrototypeTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/BossChasePrototypeTools.cs.meta",
+      "sha256": "207d7f4766fe60a7392117eae66c3092a0e3b1d094d1ba5a12f8db100de828be",
+      "normalized_sha256": "eb03103a9c09d5357b3517bb12e1ffa5e017a688d2a10168de4aa1f2183bdfc6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/BossSlamPrototypeTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/BossSlamPrototypeTools.cs",
+      "sha256": "878a8231a888364cba44e99dc13f60f0488fa7605bd36b2b75d2dcb44bd94cfc",
+      "normalized_sha256": "878a8231a888364cba44e99dc13f60f0488fa7605bd36b2b75d2dcb44bd94cfc"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/BossSlamPrototypeTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/BossSlamPrototypeTools.cs.meta",
+      "sha256": "9694a97d2728325458d41dfc9be87f7a1f121d1a0c70aa26b0e5c7709b736859",
+      "normalized_sha256": "9694a97d2728325458d41dfc9be87f7a1f121d1a0c70aa26b0e5c7709b736859"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/CombatAudioIconSettings.cs",
+      "path": "src/StudentRaiser/Assets/Editor/CombatAudioIconSettings.cs",
+      "sha256": "b8d75dfd549715abca3a9a0de7dd976c7284f82d4ca6d3dcccf8b45e6ddad29c",
+      "normalized_sha256": "b8d75dfd549715abca3a9a0de7dd976c7284f82d4ca6d3dcccf8b45e6ddad29c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/CombatAudioIconSettings.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/CombatAudioIconSettings.cs.meta",
+      "sha256": "b7bdff41fa291461d10fc77a38c2a705cbcc112cee886939c5052570f3a6d9ff",
+      "normalized_sha256": "b7bdff41fa291461d10fc77a38c2a705cbcc112cee886939c5052570f3a6d9ff"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/CombatPrototypeTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/CombatPrototypeTools.cs",
+      "sha256": "05f96da4ce2fe6010b5c0f570cfeb648f4ec7e229275cae386b1dfe441ffdd57",
+      "normalized_sha256": "05f96da4ce2fe6010b5c0f570cfeb648f4ec7e229275cae386b1dfe441ffdd57"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/CombatPrototypeTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/CombatPrototypeTools.cs.meta",
+      "sha256": "34c53014cc37a2c5e2b2632f96a7784701392c471af57082958f2818d8641378",
+      "normalized_sha256": "3fc76f91c1f3d01716b9023299086f2ba22f4fe081b47842b684d1297004c72a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/DavidSkillIsolationChecks.cs",
+      "path": "src/StudentRaiser/Assets/Editor/DavidSkillIsolationChecks.cs",
+      "sha256": "150a715985905efa64ab824219e2abbc0343277ca73e969aad9328e4ae3d1d89",
+      "normalized_sha256": "150a715985905efa64ab824219e2abbc0343277ca73e969aad9328e4ae3d1d89"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/DavidSkillIsolationChecks.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/DavidSkillIsolationChecks.cs.meta",
+      "sha256": "195e9eb18cc7d4422413a19f418df3fa28103a52418f9851665ddc11e629c37a",
+      "normalized_sha256": "195e9eb18cc7d4422413a19f418df3fa28103a52418f9851665ddc11e629c37a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/EnemyTelegraphChecks.cs",
+      "path": "src/StudentRaiser/Assets/Editor/EnemyTelegraphChecks.cs",
+      "sha256": "94c38cbe2113715e815e46db69d7cde8e925a1c9c297cb276715bc531b2362da",
+      "normalized_sha256": "94c38cbe2113715e815e46db69d7cde8e925a1c9c297cb276715bc531b2362da"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/EnemyTelegraphChecks.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/EnemyTelegraphChecks.cs.meta",
+      "sha256": "b5178285b1b2d020993a845b54318c0950e95915f0da335b12e62756d1f3ad8b",
+      "normalized_sha256": "2064cff838b54f08fe281c25f35db2e6f2d8c59b8227be1bc9f079d332574214"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/EnemyTelegraphPreviewWindow.cs",
+      "path": "src/StudentRaiser/Assets/Editor/EnemyTelegraphPreviewWindow.cs",
+      "sha256": "02c9159ab69849139d5bde2537ac83716c08fdbb9c803730df179eab5abf6959",
+      "normalized_sha256": "02c9159ab69849139d5bde2537ac83716c08fdbb9c803730df179eab5abf6959"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/EnemyTelegraphPreviewWindow.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/EnemyTelegraphPreviewWindow.cs.meta",
+      "sha256": "63a96541ee51c075f1e3c205adb787d1e134208569512e14364d088cf609f3a8",
+      "normalized_sha256": "de2754d88b3346e27c443c21c3a4119de5b0b562f07c36b29348cd7a5571cf59"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/GameAudioChecks.cs",
+      "path": "src/StudentRaiser/Assets/Editor/GameAudioChecks.cs",
+      "sha256": "6cdb30b1c3fb004a4c5d8bcfc7fbb286f3c841b1d2e4f4db4876a540ced11d89",
+      "normalized_sha256": "6cdb30b1c3fb004a4c5d8bcfc7fbb286f3c841b1d2e4f4db4876a540ced11d89"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/GameAudioChecks.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/GameAudioChecks.cs.meta",
+      "sha256": "99a444054faae256755368458a969727e93f712d499ca902210f0cabebdca195",
+      "normalized_sha256": "99a444054faae256755368458a969727e93f712d499ca902210f0cabebdca195"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/GameTitleScreenBuild.cs",
+      "path": "src/StudentRaiser/Assets/Editor/GameTitleScreenBuild.cs",
+      "sha256": "9466e7363748781050c49c05ec3fb9688432cba6a9bf7b46aadf0bd54d805547",
+      "normalized_sha256": "9466e7363748781050c49c05ec3fb9688432cba6a9bf7b46aadf0bd54d805547"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/GameTitleScreenBuild.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/GameTitleScreenBuild.cs.meta",
+      "sha256": "259aefc06efa202de59736fa07b43c9a67053b1366f706de2f7241b64fbf9fc0",
+      "normalized_sha256": "259aefc06efa202de59736fa07b43c9a67053b1366f706de2f7241b64fbf9fc0"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/MarbleEruptionPrototypeTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/MarbleEruptionPrototypeTools.cs",
+      "sha256": "7cba04e293fb4fad24d3123bb63df8abd9dd0a9bae89934309979e1d81dfb578",
+      "normalized_sha256": "7cba04e293fb4fad24d3123bb63df8abd9dd0a9bae89934309979e1d81dfb578"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/MarbleEruptionPrototypeTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/MarbleEruptionPrototypeTools.cs.meta",
+      "sha256": "3929a01cc376511440871459adc7b29dd865751eb79c17d06e57470fc1713699",
+      "normalized_sha256": "c93357cc9c1fa5a4a4cfc795f03f79e92bf2114027e937d23aeab71ea46c8b33"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/MichelangeloEncounterTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/MichelangeloEncounterTools.cs",
+      "sha256": "99bc74d03e0bbc264a0c6600fcfbb8fc9a0fee7a1bf9cd9284953be502e9ab0a",
+      "normalized_sha256": "99bc74d03e0bbc264a0c6600fcfbb8fc9a0fee7a1bf9cd9284953be502e9ab0a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/MichelangeloEncounterTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/MichelangeloEncounterTools.cs.meta",
+      "sha256": "28fa7f1bdab9d0efbf5ae41b21757643122a9f0ee0f554aa37d3ef0d264a3fa5",
+      "normalized_sha256": "28fa7f1bdab9d0efbf5ae41b21757643122a9f0ee0f554aa37d3ef0d264a3fa5"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/MovementPrototypeTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/MovementPrototypeTools.cs",
+      "sha256": "1dd4abdee4cea4bedf954519b5dcd8705800a85d2dffb54d5b7190a9cb02836e",
+      "normalized_sha256": "1dd4abdee4cea4bedf954519b5dcd8705800a85d2dffb54d5b7190a9cb02836e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/MovementPrototypeTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/MovementPrototypeTools.cs.meta",
+      "sha256": "f6252293334aa75cd093788928dd9d350c8562585ed8f7d3896ef562e98af3bc",
+      "normalized_sha256": "467ad9f828a4343780127ee40a70227e4a4d564d1eeb542e23d8e9452fb71d1b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/NotebookOpeningChecks.cs",
+      "path": "src/StudentRaiser/Assets/Editor/NotebookOpeningChecks.cs",
+      "sha256": "e65f7142779c2c0fd3f296f718e782a414190385270829938210a3fe06d748a0",
+      "normalized_sha256": "e65f7142779c2c0fd3f296f718e782a414190385270829938210a3fe06d748a0"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/NotebookOpeningChecks.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/NotebookOpeningChecks.cs.meta",
+      "sha256": "31f2faff4ef5a8674c54851f10573615be8e435dd1e0725652372938f66d6262",
+      "normalized_sha256": "512b72da758e9495aa35cc4722bf7f4778b7c227ac519ccbc250f99c60fef6bc"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/NotebookOpeningReleaseBuild.cs",
+      "path": "src/StudentRaiser/Assets/Editor/NotebookOpeningReleaseBuild.cs",
+      "sha256": "c4bfb333d8030701d0c50139b85591cc065620c5a4964ad0e232c76bc67f3dbb",
+      "normalized_sha256": "c4bfb333d8030701d0c50139b85591cc065620c5a4964ad0e232c76bc67f3dbb"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/NotebookOpeningReleaseBuild.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/NotebookOpeningReleaseBuild.cs.meta",
+      "sha256": "04f298a57ad23bbd84f3ac2c6a1f0c6634a6fd3c0b18cf31827d6813ef1990ea",
+      "normalized_sha256": "e272a8b9739e49e97cc309eebfdd7d33afacf531665e06c3f5748f2533fd1f81"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/NotebookOpeningTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/NotebookOpeningTools.cs",
+      "sha256": "b56e89b0c064f84fd62b1ba97639211315c5f628eace864244c3b88d4dbff9d2",
+      "normalized_sha256": "b56e89b0c064f84fd62b1ba97639211315c5f628eace864244c3b88d4dbff9d2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/NotebookOpeningTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/NotebookOpeningTools.cs.meta",
+      "sha256": "99671fc5c95a6a0d0fca5911d909912febc138171b3862e1517fb0443e245c8c",
+      "normalized_sha256": "99671fc5c95a6a0d0fca5911d909912febc138171b3862e1517fb0443e245c8c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/PortraitPreview.cs",
+      "path": "src/StudentRaiser/Assets/Editor/PortraitPreview.cs",
+      "sha256": "ea8a44acd89020cc9d8f6338fd0c58a94d096e32ed0bc46ed5463363fd263726",
+      "normalized_sha256": "ea8a44acd89020cc9d8f6338fd0c58a94d096e32ed0bc46ed5463363fd263726"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/PortraitPreview.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/PortraitPreview.cs.meta",
+      "sha256": "e11e7d18662750a9d26c6e5c22b9aa316ebf36d888243408b560eac5312e52f4",
+      "normalized_sha256": "e11e7d18662750a9d26c6e5c22b9aa316ebf36d888243408b560eac5312e52f4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/RunBuildQaBuild.cs",
+      "path": "src/StudentRaiser/Assets/Editor/RunBuildQaBuild.cs",
+      "sha256": "9aa1820ca34eaf343e5196287eecac72d54043b9698e3a0211bf478bb3dfc324",
+      "normalized_sha256": "9aa1820ca34eaf343e5196287eecac72d54043b9698e3a0211bf478bb3dfc324"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/RunBuildQaBuild.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/RunBuildQaBuild.cs.meta",
+      "sha256": "265e118c93cd9c53b0ef502ce69d31d0115705a3df10ab8e4baf85cbc0ff8700",
+      "normalized_sha256": "adb86acf7c636ad303909016f796255763e67cc453b2291f77bf41c911aba2a8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/ScienceBossPrototypeTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/ScienceBossPrototypeTools.cs",
+      "sha256": "9f9b83ef6f7cfa78158c3f60c4ec96ec9a0e48e06c878588f6faf31861e8a70f",
+      "normalized_sha256": "9f9b83ef6f7cfa78158c3f60c4ec96ec9a0e48e06c878588f6faf31861e8a70f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/ScienceBossPrototypeTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/ScienceBossPrototypeTools.cs.meta",
+      "sha256": "b91e43fffcc9a598e9afe30ac87bdceb766809b7a3dcb64424736b5d62435d3e",
+      "normalized_sha256": "056db8473c6ad65a34611ed7baf46847d9eeb2b119e4efe872edb0e72866c931"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/SharpHitEffectPreviewWindow.cs",
+      "path": "src/StudentRaiser/Assets/Editor/SharpHitEffectPreviewWindow.cs",
+      "sha256": "62ad2fa0100837d56242e99e3f1842583679912fc1162f08f038c775f8d4ebbc",
+      "normalized_sha256": "62ad2fa0100837d56242e99e3f1842583679912fc1162f08f038c775f8d4ebbc"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/SharpHitEffectPreviewWindow.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/SharpHitEffectPreviewWindow.cs.meta",
+      "sha256": "cab0723818bd8b3d79f70b08a10ff2d5f3af02baa7965ae1e5e381364e48aed4",
+      "normalized_sha256": "cab0723818bd8b3d79f70b08a10ff2d5f3af02baa7965ae1e5e381364e48aed4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/SurvivalMobSequenceTestTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/SurvivalMobSequenceTestTools.cs",
+      "sha256": "79cace1f2728066dcf2ac0348efc0bf8cc4cc0db4c0898302b904b3cf73bbc20",
+      "normalized_sha256": "79cace1f2728066dcf2ac0348efc0bf8cc4cc0db4c0898302b904b3cf73bbc20"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/SurvivalMobSequenceTestTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/SurvivalMobSequenceTestTools.cs.meta",
+      "sha256": "75a588660e22a0d17239b56ee82dc8f4b9a168d86c669b45bc15c61a7ba5d414",
+      "normalized_sha256": "0479939df3d96ab14c5ca8fd7a79ba27d044c92effc85164eb85d3f9245bf31a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/SurvivalWavePrototypeTools.cs",
+      "path": "src/StudentRaiser/Assets/Editor/SurvivalWavePrototypeTools.cs",
+      "sha256": "3706515bdafb67ab450b64b87766eacfe2c09a5778e9cb42bf38a36dbfd36473",
+      "normalized_sha256": "3706515bdafb67ab450b64b87766eacfe2c09a5778e9cb42bf38a36dbfd36473"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/SurvivalWavePrototypeTools.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/SurvivalWavePrototypeTools.cs.meta",
+      "sha256": "9243072ed17d7d5bf46eef83bd8e2c7d4d951351c73f2b2044624e93ad60ee1c",
+      "normalized_sha256": "3099bca1652a57d6fd79381211b8eedb25a840296d470249f718228b8559d9b2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/WebTrialBuild.cs",
+      "path": "src/StudentRaiser/Assets/Editor/WebTrialBuild.cs",
+      "sha256": "a905144d2747f52e32a4d1ac193d0ec4057245431cd0557e9ccfeddb8845d8ee",
+      "normalized_sha256": "a905144d2747f52e32a4d1ac193d0ec4057245431cd0557e9ccfeddb8845d8ee"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/WebTrialBuild.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/WebTrialBuild.cs.meta",
+      "sha256": "82058e06f38b787e6cce5ef885da502fc8aba0f0fca745c441400d2c6cf3c85c",
+      "normalized_sha256": "84dcdb24f4b8d196b421439ffa5d8842f17b628bcb74fb5d66d9a8e8e8ccca48"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/WorkspaceSetup.cs",
+      "path": "src/StudentRaiser/Assets/Editor/WorkspaceSetup.cs",
+      "sha256": "b0bf41ae8310b064cd4a6896b320aab5fb151406e7fd454421795eab2ad835b9",
+      "normalized_sha256": "b0bf41ae8310b064cd4a6896b320aab5fb151406e7fd454421795eab2ad835b9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor/WorkspaceSetup.cs.meta",
+      "path": "src/StudentRaiser/Assets/Editor/WorkspaceSetup.cs.meta",
+      "sha256": "a333500f29f7631006b6ea7d4674308ad686c794c1c85a0fc5b23bcc76a66c32",
+      "normalized_sha256": "a333500f29f7631006b6ea7d4674308ad686c794c1c85a0fc5b23bcc76a66c32"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins/Android.meta",
+      "path": "src/StudentRaiser/Assets/Plugins/Android.meta",
+      "sha256": "f81e67eba3023e1998303ef90396da5347142a64a3a11d2a84a172a077bfe71a",
+      "normalized_sha256": "f81e67eba3023e1998303ef90396da5347142a64a3a11d2a84a172a077bfe71a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins/Android/com.meta",
+      "path": "src/StudentRaiser/Assets/Plugins/Android/com.meta",
+      "sha256": "4080d66bd0a09a140f56a960ca814e43ba529e11b4efbe3f0d8c54720241da19",
+      "normalized_sha256": "4080d66bd0a09a140f56a960ca814e43ba529e11b4efbe3f0d8c54720241da19"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins/Android/com/studentraiser.meta",
+      "path": "src/StudentRaiser/Assets/Plugins/Android/com/studentraiser.meta",
+      "sha256": "d3d3d7673cfea305862f330a460ce8615fa106ccfb0daf85799e4207e9e99eb2",
+      "normalized_sha256": "d3d3d7673cfea305862f330a460ce8615fa106ccfb0daf85799e4207e9e99eb2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins/Android/com/studentraiser/accounts.meta",
+      "path": "src/StudentRaiser/Assets/Plugins/Android/com/studentraiser/accounts.meta",
+      "sha256": "b028d649b4a8d5365ec274bd0b21c9572c426fb11453bb7da857618f3775c188",
+      "normalized_sha256": "b028d649b4a8d5365ec274bd0b21c9572c426fb11453bb7da857618f3775c188"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins/Android/com/studentraiser/accounts/SessionVault.java",
+      "path": "src/StudentRaiser/Assets/Plugins/Android/com/studentraiser/accounts/SessionVault.java",
+      "sha256": "014f00befe70f063566a46472d3be8f9c924f6c7d06a4d87a4b1fa0fdf08b50d",
+      "normalized_sha256": "dfff5c224756443a21c3f95722e953a6a34ac1ebcea05ce98bad988d907ad894"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins/Android/com/studentraiser/accounts/SessionVault.java.meta",
+      "path": "src/StudentRaiser/Assets/Plugins/Android/com/studentraiser/accounts/SessionVault.java.meta",
+      "sha256": "fad0abf696c351c40af76e6ba6ff2408688f6389a2e814e6cb8ecb6529fd2fbd",
+      "normalized_sha256": "fad0abf696c351c40af76e6ba6ff2408688f6389a2e814e6cb8ecb6529fd2fbd"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins/WebGL.meta",
+      "path": "src/StudentRaiser/Assets/Plugins/WebGL.meta",
+      "sha256": "80e1f583c2bb5b438ba3dbb15f137d413d77815aa57dfeab1a7d2ad1cbc6ff99",
+      "normalized_sha256": "80e1f583c2bb5b438ba3dbb15f137d413d77815aa57dfeab1a7d2ad1cbc6ff99"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins/WebGL/StudentRaiserAccounts.jslib",
+      "path": "src/StudentRaiser/Assets/Plugins/WebGL/StudentRaiserAccounts.jslib",
+      "sha256": "89681219df5d41d9b7aac99a6ea510d1f4ebb4186484685ac318cb2dbd330cfc",
+      "normalized_sha256": "9abcaf2b1e73824a9079beb7d28339c28d5c4e6e1d2ae2940e4cd9822702b04d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins/WebGL/StudentRaiserAccounts.jslib.meta",
+      "path": "src/StudentRaiser/Assets/Plugins/WebGL/StudentRaiserAccounts.jslib.meta",
+      "sha256": "09cddd53c8ae87a7995da4017dd9d8382e18871096a6ff8ce7c2dc95afc6d9e6",
+      "normalized_sha256": "09cddd53c8ae87a7995da4017dd9d8382e18871096a6ff8ce7c2dc95afc6d9e6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application.meta",
+      "sha256": "c4a4f4c85242076337e95de2509194805f4f274f5fc05973645b0c40a9b45969",
+      "normalized_sha256": "d344dafc5c10eba185de8c93051ad88e2b91e9645e510a512cc3562fba53f2cd"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat.meta",
+      "sha256": "f719df5ad1396e94595bbcadb443ec6a8faaadac1adfecc39be405a3fcb4e12d",
+      "normalized_sha256": "19f249857788862ca62ec539a3f6785f3bcb300a499af4e5032b0477cdd1b774"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/AutoMoveHazard.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/AutoMoveHazard.cs",
+      "sha256": "856de98b4aeb850f2c6f51a67d30935abfd9d3cc03685af3bcd0609a1ffe5f60",
+      "normalized_sha256": "856de98b4aeb850f2c6f51a67d30935abfd9d3cc03685af3bcd0609a1ffe5f60"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/AutoMoveHazard.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/AutoMoveHazard.cs.meta",
+      "sha256": "8ec9daa14b917fc453f557a36a188dadba38811241aff1672a18dac2828f55d9",
+      "normalized_sha256": "8ec9daa14b917fc453f557a36a188dadba38811241aff1672a18dac2828f55d9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/BossChase.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/BossChase.cs",
+      "sha256": "461adf6037c25524128545860c0489fb7c688f699f6ea6715954d6817b66bf37",
+      "normalized_sha256": "461adf6037c25524128545860c0489fb7c688f699f6ea6715954d6817b66bf37"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/BossChase.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/BossChase.cs.meta",
+      "sha256": "6a7098644f45ec216202cd5db04580d910338c57a41e61a275acf8def0618e3c",
+      "normalized_sha256": "6a7098644f45ec216202cd5db04580d910338c57a41e61a275acf8def0618e3c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/BossSlamAttack.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/BossSlamAttack.cs",
+      "sha256": "f83e72600d02a0f3af4438a9a03e3677410e57d279f43f904e39c28ed4ebcb4e",
+      "normalized_sha256": "f83e72600d02a0f3af4438a9a03e3677410e57d279f43f904e39c28ed4ebcb4e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/BossSlamAttack.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/BossSlamAttack.cs.meta",
+      "sha256": "02b3cd0c59d06989829a8c7e0b79118dbca360268937ad56397d84a5e7a367d2",
+      "normalized_sha256": "02b3cd0c59d06989829a8c7e0b79118dbca360268937ad56397d84a5e7a367d2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/DavidMichelangeloEncounter.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/DavidMichelangeloEncounter.cs",
+      "sha256": "586f3f2c35c259cee039fffb52503b8dedee3adab34d1c9e9ed7d3e1d3aafcd2",
+      "normalized_sha256": "586f3f2c35c259cee039fffb52503b8dedee3adab34d1c9e9ed7d3e1d3aafcd2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/DavidMichelangeloEncounter.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/DavidMichelangeloEncounter.cs.meta",
+      "sha256": "218359a71206cdb147c3b3b20d3639d507e4ccaa13fcd2f38467c8466c6602eb",
+      "normalized_sha256": "218359a71206cdb147c3b3b20d3639d507e4ccaa13fcd2f38467c8466c6602eb"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/EinsteinTimeAttack.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/EinsteinTimeAttack.cs",
+      "sha256": "9258aeed32db5f26cb694088777d4b134a2864e95384edbad3e09bf439dc9c48",
+      "normalized_sha256": "1dbd0c5f30d308366a28b968f1f562e047294bd0c0640df8f11eff2d4d271e49"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/EinsteinTimeAttack.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/EinsteinTimeAttack.cs.meta",
+      "sha256": "64f112d9aa8ae0826fb8c328c5e02f1bdf71d74ce552ac704a6a4b90db60ec4e",
+      "normalized_sha256": "60fc8807165e4be539eb98645a41c79db4d5f5aa5b4a252ce91273f9b11d1e07"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/EnemyHealth.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/EnemyHealth.cs",
+      "sha256": "f13894d28682e54b08295b8a06d418d95244369a3e4ac8687c8310a9b8838c8e",
+      "normalized_sha256": "f13894d28682e54b08295b8a06d418d95244369a3e4ac8687c8310a9b8838c8e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/EnemyHealth.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/EnemyHealth.cs.meta",
+      "sha256": "4b7b9a9be56a4fb3552dcde7c495e469829558ce5ee7754f5110cb40b6ae5a03",
+      "normalized_sha256": "c8d48c37aedc70d4085c568120dd3fc6e9136fd1576d745d4223ac6b087a9dfd"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/IEnemyTargetProvider.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/IEnemyTargetProvider.cs",
+      "sha256": "0f8a4f0315ffc8838c676589979f4f97b0064cbf19431eebfbd73d986f6f703e",
+      "normalized_sha256": "0f8a4f0315ffc8838c676589979f4f97b0064cbf19431eebfbd73d986f6f703e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/IEnemyTargetProvider.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/IEnemyTargetProvider.cs.meta",
+      "sha256": "60881962868eecb932aa23712dc8a9f5986956ea0ed61a64e1ce5c9c2d6a8059",
+      "normalized_sha256": "f56c5ee1ddfa80815939f84a4505acde89bd5744a2972d3e315903314c02847c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/MarbleEruptionAttack.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/MarbleEruptionAttack.cs",
+      "sha256": "0725981a0469bc33aae867edc0a30d8563ced7c9a48da03b01c1230a09aa65bb",
+      "normalized_sha256": "0725981a0469bc33aae867edc0a30d8563ced7c9a48da03b01c1230a09aa65bb"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/MarbleEruptionAttack.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/MarbleEruptionAttack.cs.meta",
+      "sha256": "80ad2445861ab17c7f1df0a834a6f376fd329b4c9c2a9b79b2188140935fed4a",
+      "normalized_sha256": "80ad2445861ab17c7f1df0a834a6f376fd329b4c9c2a9b79b2188140935fed4a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/OppenheimerCriticalChainAttack.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/OppenheimerCriticalChainAttack.cs",
+      "sha256": "7fa7e89e76651b16d01b7928ce42838ef8d785ca764c75a1c5a5453167e539d4",
+      "normalized_sha256": "3b1cd4caf983bd8094c540af3eb822f2f139b59b4e7c045ad27d6e96e048fbb7"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/OppenheimerCriticalChainAttack.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/OppenheimerCriticalChainAttack.cs.meta",
+      "sha256": "d3bb422aa8c8f7ad51a1e9dbb7c95179ae23fc8a5537a9c5c3912943db5ef213",
+      "normalized_sha256": "cd61d40622865c5fee9378b368038ebaa5b5037e3e9e2ec68ef52c3b6b7a3dbc"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/PencilAutoAttack.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/PencilAutoAttack.cs",
+      "sha256": "2ecaede79c273190d0cacae36dbca40a1e39723024dc79239f7f786fe2370eb4",
+      "normalized_sha256": "2ecaede79c273190d0cacae36dbca40a1e39723024dc79239f7f786fe2370eb4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/PencilAutoAttack.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/PencilAutoAttack.cs.meta",
+      "sha256": "c676b174f00f7388df8d8256b60ce56ce84a0d587e049de916c548083f5045fa",
+      "normalized_sha256": "ce63623c62040a96627145abeb518c3098c5c3f0c92ba3409f53b3b5eecbe257"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/PencilProjectile.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/PencilProjectile.cs",
+      "sha256": "8a5ff65cd6bc7f5ea115223d63a550c530c2c011a36d99840d0ce8b7c5bdc561",
+      "normalized_sha256": "8a5ff65cd6bc7f5ea115223d63a550c530c2c011a36d99840d0ce8b7c5bdc561"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/PencilProjectile.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/PencilProjectile.cs.meta",
+      "sha256": "86a59f411a1f7581f4a49c65286c08263075379b8288ecf39f156f5068065469",
+      "normalized_sha256": "6394367543821a6ae375526a48d0f24ed37f79ded8ea230226fd840f7b66f0f8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunAccountLoginQa.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunAccountLoginQa.cs",
+      "sha256": "3cc288a586bae0578d17bd9ce411d60e4372976bf2bbfb23345c0cb0baf00575",
+      "normalized_sha256": "3cc288a586bae0578d17bd9ce411d60e4372976bf2bbfb23345c0cb0baf00575"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunAccountLoginQa.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunAccountLoginQa.cs.meta",
+      "sha256": "fe80916b757635d7593c619f522641564082f43ae498aa5c2b34fa6d3d53220a",
+      "normalized_sha256": "fe80916b757635d7593c619f522641564082f43ae498aa5c2b34fa6d3d53220a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunBuildAttackGrowthQa.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunBuildAttackGrowthQa.cs",
+      "sha256": "7ca9f7cd53b580bdcbb6a1a0696c16fced86ce0c7c56be7af561e625d923a66e",
+      "normalized_sha256": "7ca9f7cd53b580bdcbb6a1a0696c16fced86ce0c7c56be7af561e625d923a66e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunBuildAttackGrowthQa.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunBuildAttackGrowthQa.cs.meta",
+      "sha256": "a34626a1a0da723ec52fe5bb0688a452f0c87ead3fdbf8ef3b76d979ab491731",
+      "normalized_sha256": "a34626a1a0da723ec52fe5bb0688a452f0c87ead3fdbf8ef3b76d979ab491731"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunBuildQa.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunBuildQa.cs",
+      "sha256": "12536a2a574129d2314e5ec6e23a70284d0de37fb01461a29431dcffd4ec72fb",
+      "normalized_sha256": "12536a2a574129d2314e5ec6e23a70284d0de37fb01461a29431dcffd4ec72fb"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunBuildQa.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunBuildQa.cs.meta",
+      "sha256": "9352b26394aa2b435632f2d49f8f395f6b5bb6ecabf282b8005c9c0d8ba6d02c",
+      "normalized_sha256": "54c6274186ad98509b27e36dc0829ee0843343371039c4b9976c44ab61402411"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunExpansionCombat.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunExpansionCombat.cs",
+      "sha256": "374462033c8c3b5e38dcef395d850e3fe1507ce7a0971fc4bdea16a50f3a30ab",
+      "normalized_sha256": "374462033c8c3b5e38dcef395d850e3fe1507ce7a0971fc4bdea16a50f3a30ab"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunExpansionCombat.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunExpansionCombat.cs.meta",
+      "sha256": "9f1adc09335646af2fc3349f087143a5c705b231099185e7b23f674d624c73a7",
+      "normalized_sha256": "9f1adc09335646af2fc3349f087143a5c705b231099185e7b23f674d624c73a7"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunSkillGaugeQa.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunSkillGaugeQa.cs",
+      "sha256": "3de736ad3d57dfa97ad2024ad532c9ebb1b0ea8461b6c9a1c5ed4f8164ca243f",
+      "normalized_sha256": "3de736ad3d57dfa97ad2024ad532c9ebb1b0ea8461b6c9a1c5ed4f8164ca243f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunSkillGaugeQa.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunSkillGaugeQa.cs.meta",
+      "sha256": "43cf24c09aed6ca6e62b01df6bf14571d578bc778ed41bd1bf9b490a9bbb2b02",
+      "normalized_sha256": "43cf24c09aed6ca6e62b01df6bf14571d578bc778ed41bd1bf9b490a9bbb2b02"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunStartingLoadoutQa.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunStartingLoadoutQa.cs",
+      "sha256": "aa2db600edc59466a0d1ec07b1f256ed234f952db45f92e9227ba6eddc93fc32",
+      "normalized_sha256": "aa2db600edc59466a0d1ec07b1f256ed234f952db45f92e9227ba6eddc93fc32"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunStartingLoadoutQa.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunStartingLoadoutQa.cs.meta",
+      "sha256": "d94476ec888b8596039f0687a18eb0583ba208fdc23a5649e028aae0bc287b4c",
+      "normalized_sha256": "d94476ec888b8596039f0687a18eb0583ba208fdc23a5649e028aae0bc287b4c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunTitleMotionQa.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunTitleMotionQa.cs",
+      "sha256": "61b0183660966dd11bc2286174ef9439ccc4b9352f3b69ba4c5c56fa67650b9f",
+      "normalized_sha256": "61b0183660966dd11bc2286174ef9439ccc4b9352f3b69ba4c5c56fa67650b9f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/RunTitleMotionQa.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/RunTitleMotionQa.cs.meta",
+      "sha256": "5204d4ab8d9df6980073f4eff4d69fbf559785fac7ef63216c9cda09914018be",
+      "normalized_sha256": "5204d4ab8d9df6980073f4eff4d69fbf559785fac7ef63216c9cda09914018be"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SchoolStageMap.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SchoolStageMap.cs",
+      "sha256": "d5e76c4940c21892951f342f25fbdc4a4ee4ffad9dacb332429341d6ca5b6531",
+      "normalized_sha256": "d5e76c4940c21892951f342f25fbdc4a4ee4ffad9dacb332429341d6ca5b6531"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SchoolStageMap.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SchoolStageMap.cs.meta",
+      "sha256": "6883a06d32b20c433fdac7c8aa20ad89dcabe8e2a7a130b8f8c80a535b2a0321",
+      "normalized_sha256": "6883a06d32b20c433fdac7c8aa20ad89dcabe8e2a7a130b8f8c80a535b2a0321"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/ScienceBossSequence.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/ScienceBossSequence.cs",
+      "sha256": "8cb0d54ea7263d18b6b673e7b3c37c64cf00e68fcc9b14650457810156d2ab24",
+      "normalized_sha256": "8cb0d54ea7263d18b6b673e7b3c37c64cf00e68fcc9b14650457810156d2ab24"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/ScienceBossSequence.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/ScienceBossSequence.cs.meta",
+      "sha256": "4f2dec7b8aa5a6fdc09dc8bcdea17ff6d0676a8a18f0370d42e482bb1838de77",
+      "normalized_sha256": "5a0332bf2f3a17a655b6d8036ac42a8eda67d6a5735eef9aab5f0b318445f87c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalAutoMove.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalAutoMove.cs",
+      "sha256": "0da4292a644c26e18c269197d4382f1e07ece2dad39c1750128e7c7259308a34",
+      "normalized_sha256": "0da4292a644c26e18c269197d4382f1e07ece2dad39c1750128e7c7259308a34"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalAutoMove.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalAutoMove.cs.meta",
+      "sha256": "130feba32244d9a83d8e9b612e6fc161d6fe692ca232eb2bb3deeac4f50942ab",
+      "normalized_sha256": "130feba32244d9a83d8e9b612e6fc161d6fe692ca232eb2bb3deeac4f50942ab"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalMob.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalMob.cs",
+      "sha256": "fd96b9be274fac6e27065879513f9db2517a08c1395af24c8ac1382b73d80e53",
+      "normalized_sha256": "ecac629a7b087626eb22cad7d31e5f10fdcec8ac2924126d54a32bfe08b3b7e9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalMob.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalMob.cs.meta",
+      "sha256": "f664bdb7e4c19b37c5258a71e7e0b444b1ffe2f05f515ed87ab1b40833eddac9",
+      "normalized_sha256": "7f8931ef0b54c134014179ac7ccd594e3894112ebc0d04709b49885e305744e8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalRunDamageReport.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalRunDamageReport.cs",
+      "sha256": "7c7651cda730ad9c90e7e2090bb08706da3fcb8ed88833b86590e40756a4ee49",
+      "normalized_sha256": "7c7651cda730ad9c90e7e2090bb08706da3fcb8ed88833b86590e40756a4ee49"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalRunDamageReport.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalRunDamageReport.cs.meta",
+      "sha256": "ba707560c982e58d49ed398020ee38ef9393af2f008b96d0d0a6102195b08807",
+      "normalized_sha256": "ba707560c982e58d49ed398020ee38ef9393af2f008b96d0d0a6102195b08807"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalStudyAttacks.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalStudyAttacks.cs",
+      "sha256": "70a2e4b10d4e2138f725f5270e0025bb653ad589505d28f8fe0f439b7022be00",
+      "normalized_sha256": "70a2e4b10d4e2138f725f5270e0025bb653ad589505d28f8fe0f439b7022be00"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalStudyAttacks.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalStudyAttacks.cs.meta",
+      "sha256": "edd3c270f1d14913c557db4129923cf765e1b71592e953db710fa6d6dc5522d3",
+      "normalized_sha256": "877177d044054a738fc0f63398b8e39a9a3440e952aecb092db7e9de177aee87"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalWaveDirector.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalWaveDirector.cs",
+      "sha256": "07e229616d88e68961a675e8f3f53451fc1f8388b964c218cdae49915d6c0356",
+      "normalized_sha256": "07e229616d88e68961a675e8f3f53451fc1f8388b964c218cdae49915d6c0356"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Combat/SurvivalWaveDirector.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Combat/SurvivalWaveDirector.cs.meta",
+      "sha256": "874c8412b59952907e8cd308f51cbd16125eda737c6676abe7ce2f2548429996",
+      "normalized_sha256": "698c9be534fc1bf7e7d566ac9c48ec2407076afca4a0de9bdecac949b35ebeab"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Player.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Player.meta",
+      "sha256": "8e710abf815aee1444b3201aa10263e26576201120c5d37e664303b02bbc1bc5",
+      "normalized_sha256": "b0a7594d70993e311618ed3fe6e1d1b219510876cf33151c2e466d93e140713b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Player/PlayerHealth.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Player/PlayerHealth.cs",
+      "sha256": "369ff2081ff7be90de589528c6fa6b2c62c010fd8e3128f7b707d90c89d42566",
+      "normalized_sha256": "369ff2081ff7be90de589528c6fa6b2c62c010fd8e3128f7b707d90c89d42566"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Player/PlayerHealth.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Player/PlayerHealth.cs.meta",
+      "sha256": "fbbf24b2ad1060c938470b6267283588b0d5c5baba1f8469fe543d68378777cb",
+      "normalized_sha256": "fbbf24b2ad1060c938470b6267283588b0d5c5baba1f8469fe543d68378777cb"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Player/PlayerMovement.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Player/PlayerMovement.cs",
+      "sha256": "d088797c0ae50ce51d080108697c225532965c26811d2e53ba9f97b3e4f548af",
+      "normalized_sha256": "d088797c0ae50ce51d080108697c225532965c26811d2e53ba9f97b3e4f548af"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Player/PlayerMovement.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Player/PlayerMovement.cs.meta",
+      "sha256": "4c4a0060b25ca362cd868aa38fb1cac53c4f256323d4cee3295a735abecc3c74",
+      "normalized_sha256": "2d18616fcbb227a14966c8f5ec1a768e875b3bed978d9e53ab91b8e8a33f7e19"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression.meta",
+      "sha256": "95c98002606e369fef969e7351431eb0612daa0f96e70fd38785b3ab0003473c",
+      "normalized_sha256": "97040fd484922ef7564875d4a3901c2b9071f10cc3bad016faf2d5430b5edb7f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeAdvancedProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeAdvancedProgression.cs",
+      "sha256": "5eaaa2c992a4585128137169b9e86f8ea902ec6c75fbf953c6a4c651f106514a",
+      "normalized_sha256": "5eaaa2c992a4585128137169b9e86f8ea902ec6c75fbf953c6a4c651f106514a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeAdvancedProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeAdvancedProgression.cs.meta",
+      "sha256": "e7a51481fdbf94a27882465d472d8e25028a2e8827fe199913543db700573cd9",
+      "normalized_sha256": "e7a51481fdbf94a27882465d472d8e25028a2e8827fe199913543db700573cd9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeChallengeProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeChallengeProgression.cs",
+      "sha256": "aba5dbbec5596cca25f04333409ad2e6922aef8388cef780fb90db6850cca138",
+      "normalized_sha256": "aba5dbbec5596cca25f04333409ad2e6922aef8388cef780fb90db6850cca138"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeChallengeProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeChallengeProgression.cs.meta",
+      "sha256": "0788be774f71df0dae1154c70148d9e297c2d28d274397b0e380a2b07cc6f391",
+      "normalized_sha256": "130f136be7f1420efa33ac23c85dc9fc6b1031f9668c17b7d2340fbb3322bfc2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeChestProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeChestProgression.cs",
+      "sha256": "de4fcb6afed9995a4eab41177423182e677fc2be28bf1406be8574a0b64d91fc",
+      "normalized_sha256": "de4fcb6afed9995a4eab41177423182e677fc2be28bf1406be8574a0b64d91fc"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeChestProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeChestProgression.cs.meta",
+      "sha256": "ebdb26186646df678779eb77bff1a40623392b71b27b30714ee75a5fd8839958",
+      "normalized_sha256": "ebdb26186646df678779eb77bff1a40623392b71b27b30714ee75a5fd8839958"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeCombatBuild.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeCombatBuild.cs",
+      "sha256": "152b787ff5a9f1d2222c5a9d3f701865d2342708745a316c05506a3472d7534b",
+      "normalized_sha256": "152b787ff5a9f1d2222c5a9d3f701865d2342708745a316c05506a3472d7534b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeCombatBuild.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeCombatBuild.cs.meta",
+      "sha256": "68eb55b83c77dd6380f95328b5f08e4d706fcc525e920ab5ec9c5b8c942498f0",
+      "normalized_sha256": "68eb55b83c77dd6380f95328b5f08e4d706fcc525e920ab5ec9c5b8c942498f0"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeCouponProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeCouponProgression.cs",
+      "sha256": "9e5e3bd9e671f1f07b038a8965d8e0341ff229c224ca7db92d72244734b15dd2",
+      "normalized_sha256": "9e5e3bd9e671f1f07b038a8965d8e0341ff229c224ca7db92d72244734b15dd2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeCouponProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeCouponProgression.cs.meta",
+      "sha256": "60be56704f3344b66900c7ab851e25fb3e1193ffbef56b7e609726fd9ba343e3",
+      "normalized_sha256": "60be56704f3344b66900c7ab851e25fb3e1193ffbef56b7e609726fd9ba343e3"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDifficultyProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDifficultyProgression.cs",
+      "sha256": "4fd505479bf712cf5e15031aa586b8d9500015f257de4cf823121f989adf53e3",
+      "normalized_sha256": "4fd505479bf712cf5e15031aa586b8d9500015f257de4cf823121f989adf53e3"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDifficultyProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDifficultyProgression.cs.meta",
+      "sha256": "879668038cff032ab527d5d7f283344878eade50067e2f6f57d94bfb4f3772a8",
+      "normalized_sha256": "879668038cff032ab527d5d7f283344878eade50067e2f6f57d94bfb4f3772a8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDungeonBattle.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDungeonBattle.cs",
+      "sha256": "af551437671408ec9735fa237575dad4fe08c6371fc6bd498798873eeb506e43",
+      "normalized_sha256": "af551437671408ec9735fa237575dad4fe08c6371fc6bd498798873eeb506e43"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDungeonBattle.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDungeonBattle.cs.meta",
+      "sha256": "665e69c40ee937366179dfbae7a63c3b1d8d68e74e6e1a64918b0ed4a60e83ed",
+      "normalized_sha256": "665e69c40ee937366179dfbae7a63c3b1d8d68e74e6e1a64918b0ed4a60e83ed"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDungeonProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDungeonProgression.cs",
+      "sha256": "27e55aeae046cbcf90ff9e79b2668ee9eec40afa74f043f3590792be72122e83",
+      "normalized_sha256": "27e55aeae046cbcf90ff9e79b2668ee9eec40afa74f043f3590792be72122e83"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDungeonProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeDungeonProgression.cs.meta",
+      "sha256": "76108badf51c878e5cb4e702fad8c102ff11b56aafa53ae0f924aca7524f7b72",
+      "normalized_sha256": "76108badf51c878e5cb4e702fad8c102ff11b56aafa53ae0f924aca7524f7b72"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeEquipmentCatalog.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeEquipmentCatalog.cs",
+      "sha256": "f0b22bbd6ad023e2b6e01624b12b66796fda130a1f047bb3efe99e27db838adf",
+      "normalized_sha256": "f0b22bbd6ad023e2b6e01624b12b66796fda130a1f047bb3efe99e27db838adf"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeEquipmentCatalog.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeEquipmentCatalog.cs.meta",
+      "sha256": "44dd2a455381e71dff7000ca9180f36a27a76da1242e8f488154a063dcdc4695",
+      "normalized_sha256": "cb22e4778efee72cca8630d791d74d5585b75f47698bcf86256c37711e15c67a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeMonthlyExam.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeMonthlyExam.cs",
+      "sha256": "ea8f6a2ca7826ca133840120f3bda37dce6959a0b0fd42f236cd9de19ee80082",
+      "normalized_sha256": "ea8f6a2ca7826ca133840120f3bda37dce6959a0b0fd42f236cd9de19ee80082"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeMonthlyExam.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeMonthlyExam.cs.meta",
+      "sha256": "c069519819638b4e9508bc196bd6e7482e1f00ad0edc390485262b71a0c5546d",
+      "normalized_sha256": "c069519819638b4e9508bc196bd6e7482e1f00ad0edc390485262b71a0c5546d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSoloRaid.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSoloRaid.cs",
+      "sha256": "452c8953f9e17d9b8f2561c65678a5dd02f67247eddf839f2402e0c3d81b9799",
+      "normalized_sha256": "452c8953f9e17d9b8f2561c65678a5dd02f67247eddf839f2402e0c3d81b9799"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSoloRaid.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSoloRaid.cs.meta",
+      "sha256": "ceb16a7376cef7c13d6a6f5059ea32dbf7c472ffecb737f8851cda5b5cb59035",
+      "normalized_sha256": "ceb16a7376cef7c13d6a6f5059ea32dbf7c472ffecb737f8851cda5b5cb59035"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSpecialExamBattle.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSpecialExamBattle.cs",
+      "sha256": "02d9a9263922d49833f0bf6525db0924147d368d81a975a9fdc4553076fe3e25",
+      "normalized_sha256": "02d9a9263922d49833f0bf6525db0924147d368d81a975a9fdc4553076fe3e25"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSpecialExamBattle.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSpecialExamBattle.cs.meta",
+      "sha256": "a7719a889fb77126cda1c4f473dd63e026d59b22b69e8e4af9c4013fda30795e",
+      "normalized_sha256": "a7719a889fb77126cda1c4f473dd63e026d59b22b69e8e4af9c4013fda30795e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSpecialExams.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSpecialExams.cs",
+      "sha256": "64e6ff0dbc567ad3343cc8f593811524d4ee441a514eae8b0680146afb9aae16",
+      "normalized_sha256": "64e6ff0dbc567ad3343cc8f593811524d4ee441a514eae8b0680146afb9aae16"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSpecialExams.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSpecialExams.cs.meta",
+      "sha256": "81fc08235d5bd3ed500d635ee7538dd7a43ae9bbdf26ebb445e501fedbf4c626",
+      "normalized_sha256": "81fc08235d5bd3ed500d635ee7538dd7a43ae9bbdf26ebb445e501fedbf4c626"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeStartingLoadout.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeStartingLoadout.cs",
+      "sha256": "2092e4fbcfd3accc0725c568b643f7d370dac628ab8b479b79dc2e66a4f8313f",
+      "normalized_sha256": "2092e4fbcfd3accc0725c568b643f7d370dac628ab8b479b79dc2e66a4f8313f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeStartingLoadout.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeStartingLoadout.cs.meta",
+      "sha256": "c20eb67d3f32a17f7aa4ffbdc44a26795ee8866d4af475b1ffebc52eaa220070",
+      "normalized_sha256": "c20eb67d3f32a17f7aa4ffbdc44a26795ee8866d4af475b1ffebc52eaa220070"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSupportProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSupportProgression.cs",
+      "sha256": "d31b445562f18768038ad0f42aaf81c3e896108594d595d5c773f4e7aa3a79d6",
+      "normalized_sha256": "1999449edce7e266eaaa0043279fd96775ada7fc1ac2834239d9ae60d5ba806c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSupportProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/KnowledgeSupportProgression.cs.meta",
+      "sha256": "a972fcdcd027ceaeab7fabe790a652e99b687bc45ff17e73b966052c342574ef",
+      "normalized_sha256": "a972fcdcd027ceaeab7fabe790a652e99b687bc45ff17e73b966052c342574ef"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/RunBuildProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/RunBuildProgression.cs",
+      "sha256": "6d24717d19fdce1cdf822d185ff56d94b08d86b95831a6533ecc88803f001c72",
+      "normalized_sha256": "6d24717d19fdce1cdf822d185ff56d94b08d86b95831a6533ecc88803f001c72"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/RunBuildProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/RunBuildProgression.cs.meta",
+      "sha256": "83b5dee9363a9ad558f6b4dd2546cb9438696b427ab97426cb9377a88003f505",
+      "normalized_sha256": "83b5dee9363a9ad558f6b4dd2546cb9438696b427ab97426cb9377a88003f505"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SchoolStageRewards.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SchoolStageRewards.cs",
+      "sha256": "22c8cbc1e3818848fa48403cc97b56c29eadde1c6db178821ee4c677ea915df7",
+      "normalized_sha256": "22c8cbc1e3818848fa48403cc97b56c29eadde1c6db178821ee4c677ea915df7"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SchoolStageRewards.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SchoolStageRewards.cs.meta",
+      "sha256": "732b9254a6aeedea6a34c247cf821e6f230e93780034da5e5c50c128d22864be",
+      "normalized_sha256": "732b9254a6aeedea6a34c247cf821e6f230e93780034da5e5c50c128d22864be"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SurvivalExperienceLoot.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SurvivalExperienceLoot.cs",
+      "sha256": "960bfb64e63d279d777e8e13e4967f91547a2013f71ab2796a60ed6f9314857c",
+      "normalized_sha256": "960bfb64e63d279d777e8e13e4967f91547a2013f71ab2796a60ed6f9314857c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SurvivalExperienceLoot.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SurvivalExperienceLoot.cs.meta",
+      "sha256": "4826c36576b83899d801cd8441ce47bd015480a39a848c278ce37666654d377e",
+      "normalized_sha256": "4826c36576b83899d801cd8441ce47bd015480a39a848c278ce37666654d377e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SurvivalPermanentProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SurvivalPermanentProgression.cs",
+      "sha256": "1ef90c6efb33f2269e21798f8b5a966b304e753a6a0303cb0a416c896697c405",
+      "normalized_sha256": "1ef90c6efb33f2269e21798f8b5a966b304e753a6a0303cb0a416c896697c405"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SurvivalPermanentProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SurvivalPermanentProgression.cs.meta",
+      "sha256": "c7b8333c4e83638c3e7bc8856f853f90ef14d8acff02186bde25699c4b609fec",
+      "normalized_sha256": "c7b8333c4e83638c3e7bc8856f853f90ef14d8acff02186bde25699c4b609fec"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SurvivalPriorityOrder.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SurvivalPriorityOrder.cs",
+      "sha256": "342ca631c0f1c7846214198bae634688dfb2b7047df335fc47256c2236a82dc2",
+      "normalized_sha256": "342ca631c0f1c7846214198bae634688dfb2b7047df335fc47256c2236a82dc2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SurvivalPriorityOrder.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SurvivalPriorityOrder.cs.meta",
+      "sha256": "cd8965f45af7a525ea1da83065bec4171750a5f6af492cf20177373eb55448bd",
+      "normalized_sha256": "88e4fe46091d833412669de337cc532d66b40a0c4fa6532f314242726a218834"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SurvivalRunProgression.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SurvivalRunProgression.cs",
+      "sha256": "321de4e071a93463815a02aa2247acc06d1ba4da41212bc8de861b5252a2d318",
+      "normalized_sha256": "321de4e071a93463815a02aa2247acc06d1ba4da41212bc8de861b5252a2d318"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Application/Progression/SurvivalRunProgression.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Application/Progression/SurvivalRunProgression.cs.meta",
+      "sha256": "1cde8fe9a41a7b1a1234cd962ba4f14ccdd67d009130f3855fe6acd7a5e3474d",
+      "normalized_sha256": "1cde8fe9a41a7b1a1234cd962ba4f14ccdd67d009130f3855fe6acd7a5e3474d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Bootstrap.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Bootstrap.meta",
+      "sha256": "94bba3b6bf8b806df85095e68ff9d99d2f326dacd92fd55e33e6c47cc21ed2ff",
+      "normalized_sha256": "1e6aadb1a2b3fa1c51af0d53ac6aabb318afb813708ce89b9357b350bd6e8f15"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Bootstrap/AdaptiveDisplay.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Bootstrap/AdaptiveDisplay.cs",
+      "sha256": "3318be670271e77f5328ea21215673791ae4a8812aa20d7f1b5f2c27e3734fa3",
+      "normalized_sha256": "3318be670271e77f5328ea21215673791ae4a8812aa20d7f1b5f2c27e3734fa3"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Bootstrap/AdaptiveDisplay.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Bootstrap/AdaptiveDisplay.cs.meta",
+      "sha256": "a0459cb2c8c9a99db6efacfdbf3b5d2882dca076557b7506a3525f49307f4aa6",
+      "normalized_sha256": "a0459cb2c8c9a99db6efacfdbf3b5d2882dca076557b7506a3525f49307f4aa6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Bootstrap/GameBootstrap.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Bootstrap/GameBootstrap.cs",
+      "sha256": "b16f52461d645c6878a5cf800658c5ebce91ddb66d6b1275d11013164e3db98a",
+      "normalized_sha256": "b16f52461d645c6878a5cf800658c5ebce91ddb66d6b1275d11013164e3db98a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Bootstrap/GameBootstrap.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Bootstrap/GameBootstrap.cs.meta",
+      "sha256": "81b9b018f79e41b948a7784119cc073972e22b3885fee454381d5b9569fa7df3",
+      "normalized_sha256": "81b9b018f79e41b948a7784119cc073972e22b3885fee454381d5b9569fa7df3"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Bootstrap/SchoolStageInstaller.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Bootstrap/SchoolStageInstaller.cs",
+      "sha256": "2b5e9b89fccc5203de5b6d1a346fa0c737a152370ea58d0660a96817a08b6111",
+      "normalized_sha256": "2b5e9b89fccc5203de5b6d1a346fa0c737a152370ea58d0660a96817a08b6111"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Bootstrap/SchoolStageInstaller.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Bootstrap/SchoolStageInstaller.cs.meta",
+      "sha256": "a9d82102e6456324b3a8b731201e841838ad3a6e5b8914cebd94b4f45f1a33db",
+      "normalized_sha256": "a9d82102e6456324b3a8b731201e841838ad3a6e5b8914cebd94b4f45f1a33db"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain.meta",
+      "sha256": "d806b58739adbb27e8bf805f0418254bed32c7b9663ae17af65dbc39d86471a9",
+      "normalized_sha256": "25d220a2bfafa3c2096784042eb5890ce5021705d3c41dec1c1f9f882a869af5"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat.meta",
+      "sha256": "4907671032f02434ee91a42f3d28a4fa433cc09c3b30f7cc3651414b57ca7741",
+      "normalized_sha256": "b6e1e50974f1a60ba18e8317944073a5da33c3dabaf0074f6f012127349e0adf"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/MarbleEruptionTimeline.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/MarbleEruptionTimeline.cs",
+      "sha256": "08ac1d72ab35d07906cbb3dc2856b6050a35181e733547956a13cddcc6c2553a",
+      "normalized_sha256": "08ac1d72ab35d07906cbb3dc2856b6050a35181e733547956a13cddcc6c2553a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/MarbleEruptionTimeline.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/MarbleEruptionTimeline.cs.meta",
+      "sha256": "6092499b0c703846346a08e0b3452b6ba76a63bf1484f361b8411183b0d0c91a",
+      "normalized_sha256": "6092499b0c703846346a08e0b3452b6ba76a63bf1484f361b8411183b0d0c91a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/MarbleScatterPattern.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/MarbleScatterPattern.cs",
+      "sha256": "093fc55e2e3bd9cd0c6ba5432535385112ac15abaae9a66500e96da3a8d85d00",
+      "normalized_sha256": "093fc55e2e3bd9cd0c6ba5432535385112ac15abaae9a66500e96da3a8d85d00"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/MarbleScatterPattern.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/MarbleScatterPattern.cs.meta",
+      "sha256": "d513bd1c8c9cdfcce9d12ce5c3c91fffc9819fb66647ca1b15e0d1141b472a39",
+      "normalized_sha256": "d513bd1c8c9cdfcce9d12ce5c3c91fffc9819fb66647ca1b15e0d1141b472a39"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunBuildRules.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunBuildRules.cs",
+      "sha256": "f0a7acae8429f5217f1aa05a2000fc838bc3b1375d1fcea201c3b4e4572fa328",
+      "normalized_sha256": "f0a7acae8429f5217f1aa05a2000fc838bc3b1375d1fcea201c3b4e4572fa328"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunBuildRules.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunBuildRules.cs.meta",
+      "sha256": "2edd98ef4f22832730891e34446b41301efc7f350fb0d27b1306da3617ba7195",
+      "normalized_sha256": "2edd98ef4f22832730891e34446b41301efc7f350fb0d27b1306da3617ba7195"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunDamageReport.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunDamageReport.cs",
+      "sha256": "8be86c4fff43c5dd4695f9ebcb53b3c48d69df4d4cef824a36f1fcb2eb41d776",
+      "normalized_sha256": "8be86c4fff43c5dd4695f9ebcb53b3c48d69df4d4cef824a36f1fcb2eb41d776"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunDamageReport.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunDamageReport.cs.meta",
+      "sha256": "940bda8667a44a02d47324b358196ef6957be2d0cca1b8b356f895b006cd7777",
+      "normalized_sha256": "940bda8667a44a02d47324b358196ef6957be2d0cca1b8b356f895b006cd7777"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunPriorityOrder.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunPriorityOrder.cs",
+      "sha256": "9a4b02db0cbb3bc1cec49fbec6d135432ada96e5b41a7622c9468a1120621e2f",
+      "normalized_sha256": "9a4b02db0cbb3bc1cec49fbec6d135432ada96e5b41a7622c9468a1120621e2f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunPriorityOrder.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunPriorityOrder.cs.meta",
+      "sha256": "4ade29bde543ed2aada12b5653cb93eeb9436f875803c907def65efafadef024",
+      "normalized_sha256": "975de310be4d2d6f3793b66cc055a89845ad6c69a7643dcefd31ab8230f00c87"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunUpgradeCard.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunUpgradeCard.cs",
+      "sha256": "d695986fbefe3b83a4fb1bcae47b5037bbf4d067bcaf5bf68b81682eca9ba4d3",
+      "normalized_sha256": "d695986fbefe3b83a4fb1bcae47b5037bbf4d067bcaf5bf68b81682eca9ba4d3"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunUpgradeCard.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunUpgradeCard.cs.meta",
+      "sha256": "4c950facd048634c72c6e9a1ead2f354f9af8817ead60550154f9228b3eecf67",
+      "normalized_sha256": "40e60b6133272ef1adee999c95889178bb2174a54a725e0eb31977a158c4e9a8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunWeaponBalance.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunWeaponBalance.cs",
+      "sha256": "e24793ecd93c4bd742d5d32bd7f6e467baf956008468318a594bd87e73bf2546",
+      "normalized_sha256": "e24793ecd93c4bd742d5d32bd7f6e467baf956008468318a594bd87e73bf2546"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/RunWeaponBalance.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/RunWeaponBalance.cs.meta",
+      "sha256": "cf0cf1d2a725d5875bbb9bd41abf6af925936ceb746f40563c02373ca640ff22",
+      "normalized_sha256": "cf0cf1d2a725d5875bbb9bd41abf6af925936ceb746f40563c02373ca640ff22"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/SchoolStageGeometry.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/SchoolStageGeometry.cs",
+      "sha256": "239ebfba3afa2f4e7f52aede08ee862e714f3febf62984fcdd1c5f2612ef4768",
+      "normalized_sha256": "239ebfba3afa2f4e7f52aede08ee862e714f3febf62984fcdd1c5f2612ef4768"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/SchoolStageGeometry.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/SchoolStageGeometry.cs.meta",
+      "sha256": "a80ef88e0e71ccde15a221907dfc731f9f4b995ed83130f119f971ec173b2e52",
+      "normalized_sha256": "a80ef88e0e71ccde15a221907dfc731f9f4b995ed83130f119f971ec173b2e52"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/ScienceBossRules.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/ScienceBossRules.cs",
+      "sha256": "12f83d6c0b0dba0bc71bbb5972d1d17f0bb1adc40b7910ec4666439c043a2ee8",
+      "normalized_sha256": "12f83d6c0b0dba0bc71bbb5972d1d17f0bb1adc40b7910ec4666439c043a2ee8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/ScienceBossRules.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/ScienceBossRules.cs.meta",
+      "sha256": "9f1ece6f0ea09af52e5e77e152822f007ca4c339bc50cb067e9862abf355d292",
+      "normalized_sha256": "dff151d8763d509c686e10a7ee258a87de11fa2269b6ef3baf0dcf8f51ec5a6f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/SlamAttackTimeline.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/SlamAttackTimeline.cs",
+      "sha256": "c58b93bf28b8cbbbcac4bfe22287bf3a42a3ac317ff9c24a1a543e0ec834431e",
+      "normalized_sha256": "c58b93bf28b8cbbbcac4bfe22287bf3a42a3ac317ff9c24a1a543e0ec834431e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/SlamAttackTimeline.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/SlamAttackTimeline.cs.meta",
+      "sha256": "43ec61ce09194753549bbbfaecee0f2fdc79a93dbf1b7339ab42da70656c9ad8",
+      "normalized_sha256": "43ec61ce09194753549bbbfaecee0f2fdc79a93dbf1b7339ab42da70656c9ad8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/SurvivalWaveRules.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/SurvivalWaveRules.cs",
+      "sha256": "0e3b5c9d3c9003b72ce6e4cfe4de0c20fb63a4a0815573c90a14c231f498ff35",
+      "normalized_sha256": "0e3b5c9d3c9003b72ce6e4cfe4de0c20fb63a4a0815573c90a14c231f498ff35"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/SurvivalWaveRules.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/SurvivalWaveRules.cs.meta",
+      "sha256": "c1b7e1112febccfc70237a924f4389d423bc8f6b93e4af5ecb497ef6d1bb252c",
+      "normalized_sha256": "2d091916b9011706c8fac67090aabfebc8202f5163aa9d4540a0eae5baea06e8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/WeaponCastTiming.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/WeaponCastTiming.cs",
+      "sha256": "6c9e249d55cf647e43378ca955d14f721a62d85065e38efae15796f0aa63b856",
+      "normalized_sha256": "6c9e249d55cf647e43378ca955d14f721a62d85065e38efae15796f0aa63b856"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Combat/WeaponCastTiming.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Combat/WeaponCastTiming.cs.meta",
+      "sha256": "de16ef42c9c6fdc8a30bb1424c8b76dd0fad8454e1cc2687ae72be061df93631",
+      "normalized_sha256": "de16ef42c9c6fdc8a30bb1424c8b76dd0fad8454e1cc2687ae72be061df93631"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Progression.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Progression.meta",
+      "sha256": "1eb91db445719197794810f24ad2bcfb621a646094b4c7b8cf2fd63b445ba7fc",
+      "normalized_sha256": "5344abff15e53af03dbfa299d8355fa5c673a9456619519ca0b736ce72f0ea10"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Progression/NotebookPageProgress.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Progression/NotebookPageProgress.cs",
+      "sha256": "e7f61ce156b4dfd6a19e11fedfe5753e6fc26b17eff9d2cb9115862bbc45a46c",
+      "normalized_sha256": "e7f61ce156b4dfd6a19e11fedfe5753e6fc26b17eff9d2cb9115862bbc45a46c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Progression/NotebookPageProgress.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Progression/NotebookPageProgress.cs.meta",
+      "sha256": "7ed21e7fc4dfc3c1c93ea2ebed0dadf043a8fdfdc3fe1a7b9389840ba21849e1",
+      "normalized_sha256": "b42fb9faa8ae047e98421277af54bf7eb307c4ae0e902b14ed7d825226057310"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Progression/StudentMovementRules.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Progression/StudentMovementRules.cs",
+      "sha256": "570202ad4d57a2a691d728dcf6db31e62098d97927d6a131aef94ec5c2d4dea5",
+      "normalized_sha256": "570202ad4d57a2a691d728dcf6db31e62098d97927d6a131aef94ec5c2d4dea5"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Domain/Progression/StudentMovementRules.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Domain/Progression/StudentMovementRules.cs.meta",
+      "sha256": "ec55adb61ac9c3d31854564f2002990d46221b90ad918949105b8e18f1c72d29",
+      "normalized_sha256": "ec55adb61ac9c3d31854564f2002990d46221b90ad918949105b8e18f1c72d29"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure.meta",
+      "sha256": "bc51c9b4a17981f9f85485c6fb9c3db3f91e9abefe523810a4605d32bd3a106e",
+      "normalized_sha256": "c2a413aa803a84ba8279755565cd011c1f66795ce52a1f55b2a256de38d92ad8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts.meta",
+      "sha256": "3ffe481d4de86a1f3a945fdcfc8f12d6ebb712911ef53d965d97920153525c46",
+      "normalized_sha256": "3ffe481d4de86a1f3a945fdcfc8f12d6ebb712911ef53d965d97920153525c46"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/AccountSyncPolicy.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/AccountSyncPolicy.cs",
+      "sha256": "11160cb714ea89a298ec8c045e988caccff0c6a626978ee6d07f173ca8979531",
+      "normalized_sha256": "11160cb714ea89a298ec8c045e988caccff0c6a626978ee6d07f173ca8979531"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/AccountSyncPolicy.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/AccountSyncPolicy.cs.meta",
+      "sha256": "90c142c6e796efbcfee33ca511ffd89c38026636aad24e55ad8b0da6a9f1b07d",
+      "normalized_sha256": "90c142c6e796efbcfee33ca511ffd89c38026636aad24e55ad8b0da6a9f1b07d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/CouponSaveSnapshot.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/CouponSaveSnapshot.cs",
+      "sha256": "70bd4dbf01640c26689ebb3f11fbcdca31fb9f8c340e7b947c3fa7f1b808f6b7",
+      "normalized_sha256": "70bd4dbf01640c26689ebb3f11fbcdca31fb9f8c340e7b947c3fa7f1b808f6b7"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/CouponSaveSnapshot.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/CouponSaveSnapshot.cs.meta",
+      "sha256": "32aa78fa663e2a6b7b596593aaacae0fbd1df53f2af40b70373d82a3201f44e6",
+      "normalized_sha256": "32aa78fa663e2a6b7b596593aaacae0fbd1df53f2af40b70373d82a3201f44e6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountCoupons.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountCoupons.cs",
+      "sha256": "4b632860315486a0116b16e16932e5a659e7a206882d1df292c050cdfc30d67d",
+      "normalized_sha256": "4b632860315486a0116b16e16932e5a659e7a206882d1df292c050cdfc30d67d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountCoupons.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountCoupons.cs.meta",
+      "sha256": "4d88b7bab3edc5519cf14d9af0419493791405adfba1f58f51480ac5d0ab430f",
+      "normalized_sha256": "4d88b7bab3edc5519cf14d9af0419493791405adfba1f58f51480ac5d0ab430f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountRestore.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountRestore.cs",
+      "sha256": "0db72f75a483afe704cb9f5f0d49462b106c3b7067127848593cd6a44e0ce5fb",
+      "normalized_sha256": "0db72f75a483afe704cb9f5f0d49462b106c3b7067127848593cd6a44e0ce5fb"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountRestore.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountRestore.cs.meta",
+      "sha256": "81204ea45daaa35c05d70a66ebfb075ad7705f14111f7880a63edaf054a4be0a",
+      "normalized_sha256": "81204ea45daaa35c05d70a66ebfb075ad7705f14111f7880a63edaf054a4be0a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountService.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountService.cs",
+      "sha256": "514136f4b63eed5d13c7121772efd33aad52976c6043a8bb6b6402964db892ee",
+      "normalized_sha256": "514136f4b63eed5d13c7121772efd33aad52976c6043a8bb6b6402964db892ee"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountService.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountService.cs.meta",
+      "sha256": "1666b11253ae13daf3465809a391a0a2fd091ea2732dd1dbf60b4e9ee8732295",
+      "normalized_sha256": "1666b11253ae13daf3465809a391a0a2fd091ea2732dd1dbf60b4e9ee8732295"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountSessionVault.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountSessionVault.cs",
+      "sha256": "21d1698f1875b761927214e1ccfcfd5cdeea846d86ffe670464768155b751f35",
+      "normalized_sha256": "21d1698f1875b761927214e1ccfcfd5cdeea846d86ffe670464768155b751f35"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountSessionVault.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Accounts/GameAccountSessionVault.cs.meta",
+      "sha256": "e65df3f193f4082d5f00f88cd050388ef21ad76245cdea5256c40593e76b9325",
+      "normalized_sha256": "e65df3f193f4082d5f00f88cd050388ef21ad76245cdea5256c40593e76b9325"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence.meta",
+      "sha256": "c6da6cd24f0912bfb7f5e2c6e86a5f2c828d53d8f50747d5aabb3572fd685eda",
+      "normalized_sha256": "34f412a0e72fd50bcc787c262dd3bc95cb8eda723a0f2d3d47b72187fc7adeca"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/GameFrameRate.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/GameFrameRate.cs",
+      "sha256": "e36ab47ecd927ba453d4160792cb51d6c3abcda18cd3c952733b9ad754214ced",
+      "normalized_sha256": "e36ab47ecd927ba453d4160792cb51d6c3abcda18cd3c952733b9ad754214ced"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/GameFrameRate.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/GameFrameRate.cs.meta",
+      "sha256": "05758c39ef9a7a1fe0458ee485731217b59c9b07016e438ba36599e5619ccd8d",
+      "normalized_sha256": "05758c39ef9a7a1fe0458ee485731217b59c9b07016e438ba36599e5619ccd8d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/GamePreferences.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/GamePreferences.cs",
+      "sha256": "1ea2979b3b9cfffb2df8944da2948655e3a445f9ff828df12e5deb553a855e76",
+      "normalized_sha256": "1ea2979b3b9cfffb2df8944da2948655e3a445f9ff828df12e5deb553a855e76"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/GamePreferences.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/GamePreferences.cs.meta",
+      "sha256": "9fc57c2f1afc715959f6c8985f963d9ef42f80ed9f7cdbe94cf91ccd405a9961",
+      "normalized_sha256": "99b3cbb093c41ec1dd78c12e283192452feccdf59d8cde25b8bc31f9421be046"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/JoystickPreferences.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/JoystickPreferences.cs",
+      "sha256": "ee6c1b172fa7d13e3ccd71bc49a530728b2fad2ea9f46ee7cd924cf4f04db946",
+      "normalized_sha256": "ee6c1b172fa7d13e3ccd71bc49a530728b2fad2ea9f46ee7cd924cf4f04db946"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/JoystickPreferences.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/JoystickPreferences.cs.meta",
+      "sha256": "fa4c9c6262ae698ca0982dba9bb02b89f664ee708b9905404020f3138fbd7360",
+      "normalized_sha256": "fa4c9c6262ae698ca0982dba9bb02b89f664ee708b9905404020f3138fbd7360"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/SaveArchive.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/SaveArchive.cs",
+      "sha256": "c35ebdcf2f61117ab21aae4e9254aaa2c2757b62ebbdd55261cb1fe6f648d511",
+      "normalized_sha256": "c35ebdcf2f61117ab21aae4e9254aaa2c2757b62ebbdd55261cb1fe6f648d511"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/SaveArchive.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/SaveArchive.cs.meta",
+      "sha256": "accbf486d60ba6bf8a56131f832876e2214a06e9dadde792b428a234490fb023",
+      "normalized_sha256": "accbf486d60ba6bf8a56131f832876e2214a06e9dadde792b428a234490fb023"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/SaveArchiveStore.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/SaveArchiveStore.cs",
+      "sha256": "f6bb72ce8546afedba1454bb39a3859494e702078d588f5e9bb433e281446ec4",
+      "normalized_sha256": "f6bb72ce8546afedba1454bb39a3859494e702078d588f5e9bb433e281446ec4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Infrastructure/Persistence/SaveArchiveStore.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Infrastructure/Persistence/SaveArchiveStore.cs.meta",
+      "sha256": "1f6c5f9ca96c83f6cb7ef567cce2b086be3bf9ca89bc95f9e226230d5ffaef4e",
+      "normalized_sha256": "1f6c5f9ca96c83f6cb7ef567cce2b086be3bf9ca89bc95f9e226230d5ffaef4e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation.meta",
+      "sha256": "e492cdbd0d098292586bfb1287bb2c662cefb6f092117016f93d08df68e2a46a",
+      "normalized_sha256": "3d5d31e858f4d9c06a659d07eee98b6e8bef18cd978783dde0866315ba04816b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects.meta",
+      "sha256": "c681ab63e63d3dd7eec700f4efddf962cc615dae7044a09359c280d9d6d5384f",
+      "normalized_sha256": "bbe2e84ed5dcb174588a236ea79bede61fe21ad9dde969e72198f223587febe8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/CombatAudio.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/CombatAudio.cs",
+      "sha256": "c8185605474d1168490496b2381eb5a5ed845fa3395fef60cc1b04d336e43b79",
+      "normalized_sha256": "c8185605474d1168490496b2381eb5a5ed845fa3395fef60cc1b04d336e43b79"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/CombatAudio.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/CombatAudio.cs.meta",
+      "sha256": "2d44f944da353c2d4e16ce37b70d25e3f500d67eadc10e0e6ac5fe504ecd2337",
+      "normalized_sha256": "92dfadb47e987562aa6d663b285a09d26984e5e471194fee095f0d4e8e83644e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/CookedSchoolFX.shader",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/CookedSchoolFX.shader",
+      "sha256": "34bc9103f8a095fccdb1d62db6d5005672f2a83edc5339ed58039112ba6e36f5",
+      "normalized_sha256": "34bc9103f8a095fccdb1d62db6d5005672f2a83edc5339ed58039112ba6e36f5"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/CookedSchoolFX.shader.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/CookedSchoolFX.shader.meta",
+      "sha256": "9c924a09929a646f8f46200e586661ac8249b002f62bda9ba33f4896cf97c2a2",
+      "normalized_sha256": "9c924a09929a646f8f46200e586661ac8249b002f62bda9ba33f4896cf97c2a2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/EnemyAttackTelegraph.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/EnemyAttackTelegraph.cs",
+      "sha256": "af3b008bbe3d6b4dfb102ba3cb7ec95996926393ccf6f17be841f6a3669eb5f0",
+      "normalized_sha256": "af3b008bbe3d6b4dfb102ba3cb7ec95996926393ccf6f17be841f6a3669eb5f0"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/EnemyAttackTelegraph.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/EnemyAttackTelegraph.cs.meta",
+      "sha256": "3bdc34617d53cd5e3d9c5a02b55ef07557c25192c1de6a83efa6ee14ff46b9d4",
+      "normalized_sha256": "70d8fd2d871df849564a63472792060caf618d29782e973ac1a167918df57221"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/GameMusic.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/GameMusic.cs",
+      "sha256": "89eaf6979ea3d1c52f3050b9094ced13b32b1f7f74326bd84c5c28f6bb23281d",
+      "normalized_sha256": "89eaf6979ea3d1c52f3050b9094ced13b32b1f7f74326bd84c5c28f6bb23281d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/GameMusic.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/GameMusic.cs.meta",
+      "sha256": "127c16c78fd2f5dbc8ec4531f11208ddbfd567bb8b6f53272c72a62aebdde5fb",
+      "normalized_sha256": "fb02a9f041f9f3483d4ab991a5eac95d4a220ae800cbc3f970f6c9c247d9843b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeAttackTrail.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeAttackTrail.cs",
+      "sha256": "d7015df66269ac6729101053c04568c986ed0fbce19c0d1cc700df447ef3170f",
+      "normalized_sha256": "d7015df66269ac6729101053c04568c986ed0fbce19c0d1cc700df447ef3170f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeAttackTrail.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeAttackTrail.cs.meta",
+      "sha256": "51e4c2d3cfafa21d95be2e19bf0664b551fae5edf48f38b458b0cc7f0e8b4f93",
+      "normalized_sha256": "51e4c2d3cfafa21d95be2e19bf0664b551fae5edf48f38b458b0cc7f0e8b4f93"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeEffectStyle.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeEffectStyle.cs",
+      "sha256": "5789d5732dd9b79ad314089ccc03d01bae7d6a17cf30b2e8e4f6c0fc607b0c95",
+      "normalized_sha256": "5789d5732dd9b79ad314089ccc03d01bae7d6a17cf30b2e8e4f6c0fc607b0c95"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeEffectStyle.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeEffectStyle.cs.meta",
+      "sha256": "c87adc718eded514795085c272ef20aea014becc77c3edc2a3d24ae6c47c9df9",
+      "normalized_sha256": "c87adc718eded514795085c272ef20aea014becc77c3edc2a3d24ae6c47c9df9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeSkillEffectSettings.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeSkillEffectSettings.cs",
+      "sha256": "703b8fa59a5545c4315a59977b2bf3d5efbb3f73610a025031f1aff1f2b2e1e9",
+      "normalized_sha256": "703b8fa59a5545c4315a59977b2bf3d5efbb3f73610a025031f1aff1f2b2e1e9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeSkillEffectSettings.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/KnowledgeSkillEffectSettings.cs.meta",
+      "sha256": "725bd87a3649726578814477a90d68309f5ade47828582e942582b9ef4575f7b",
+      "normalized_sha256": "725bd87a3649726578814477a90d68309f5ade47828582e942582b9ef4575f7b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/MarbleEruptionEffect.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/MarbleEruptionEffect.cs",
+      "sha256": "2dcf276ca8533aafc3496873509d19cfb0fd5d57f2452e20994d3c73cb5e7306",
+      "normalized_sha256": "bef7a69dc8f902753f2ae7f1a6590bf80ec2b57512e143cfca228a72cce241c3"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/MarbleEruptionEffect.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/MarbleEruptionEffect.cs.meta",
+      "sha256": "b95f97d3b6b5c5f60004d34c37f2b78a76b5bc4c7d7ee14b56858bebabe6bcd6",
+      "normalized_sha256": "b95f97d3b6b5c5f60004d34c37f2b78a76b5bc4c7d7ee14b56858bebabe6bcd6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/NotebookOpening.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/NotebookOpening.cs",
+      "sha256": "51100880c1c363ec1f1e41d0f7fa2c7e0059462fff68a9ab7c64184f9a45a1b7",
+      "normalized_sha256": "51100880c1c363ec1f1e41d0f7fa2c7e0059462fff68a9ab7c64184f9a45a1b7"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/NotebookOpening.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/NotebookOpening.cs.meta",
+      "sha256": "04a9fe2bfd3c9aac4678f3eea68263c240cc7f8a7e900940a1bc37ba202384d5",
+      "normalized_sha256": "04a9fe2bfd3c9aac4678f3eea68263c240cc7f8a7e900940a1bc37ba202384d5"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/NotebookOpeningControls.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/NotebookOpeningControls.cs",
+      "sha256": "36d5caa13e86148e6ab2e3a1e9123e5335afff2c58c19a3c4d41d22ab5ce8d8e",
+      "normalized_sha256": "36d5caa13e86148e6ab2e3a1e9123e5335afff2c58c19a3c4d41d22ab5ce8d8e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/NotebookOpeningControls.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/NotebookOpeningControls.cs.meta",
+      "sha256": "d27b178f9db29f78ca636d89d33e5c3d8efff4e4290cf9f2d689c86a400442d2",
+      "normalized_sha256": "0f06409a27849d57e3169b5c30e92cf861c59b57b79d5f95d22371c5dc2b8f11"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/SchoolEffectVertex.shader",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/SchoolEffectVertex.shader",
+      "sha256": "3c83639534e5490a73d93c554df6d3cc03fed45411b15cacfb9d2e1466a74b59",
+      "normalized_sha256": "3c83639534e5490a73d93c554df6d3cc03fed45411b15cacfb9d2e1466a74b59"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/SchoolEffectVertex.shader.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/SchoolEffectVertex.shader.meta",
+      "sha256": "96f2fdd808d986178d98100ff88903dbf0685950dfb8672c29023ad45b4b8970",
+      "normalized_sha256": "761cf3397a92803b1c80945dd5af566523de5bbcbb19a2afc723502dab6c1b43"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/ScienceBossVisuals.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/ScienceBossVisuals.cs",
+      "sha256": "2fef1de5bc653942b64d5611c93562d897a395294a071cfafb0113094fad0836",
+      "normalized_sha256": "2fef1de5bc653942b64d5611c93562d897a395294a071cfafb0113094fad0836"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/ScienceBossVisuals.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/ScienceBossVisuals.cs.meta",
+      "sha256": "53ccbc844605f75e9cfc752bdb6f6d98ba24768068d0fafb6785796a5bafe153",
+      "normalized_sha256": "2d6a755e4cc671098c2f350b3322bdf0609545047757d3deccf545c3a38d8d50"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/SlamAttackTelegraph.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/SlamAttackTelegraph.cs",
+      "sha256": "a70ec0d626d64fd7fff603950858903f64b34d716b94b8904601bea76e29e5fb",
+      "normalized_sha256": "27e2d2ad94b0d90686818e0675780bfa71a49cb2d6322ef11ad78da6c03941c6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/SlamAttackTelegraph.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/SlamAttackTelegraph.cs.meta",
+      "sha256": "ce43fdb335826ce68cccfc418dc36052d9a7e69a6c97704c17089317411793f7",
+      "normalized_sha256": "64942afbfd4690a2b6b0ed7946b5d6e35561f1a5fda8cc130522fcee9200ba93"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/SlamGroundFracture.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/SlamGroundFracture.cs",
+      "sha256": "19e8ab20383334ef1c4ce90324a628ee35c1892f8f929c5d9315cc92f1828b9c",
+      "normalized_sha256": "19e8ab20383334ef1c4ce90324a628ee35c1892f8f929c5d9315cc92f1828b9c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/SlamGroundFracture.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/SlamGroundFracture.cs.meta",
+      "sha256": "f64aa1d125e2138a2014a415078505551d05401b84c726277bd60dd8abb9a2cc",
+      "normalized_sha256": "8ac048cf09f269a2d96e8c933efcf981533992fc5a4f900862255371b10436d0"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/SlamImpactEffect.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/SlamImpactEffect.cs",
+      "sha256": "d09897dc5399cb668ac7eebaee4ebcf3526ac75661a464256d5de360fdbd8f04",
+      "normalized_sha256": "d09897dc5399cb668ac7eebaee4ebcf3526ac75661a464256d5de360fdbd8f04"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Effects/SlamImpactEffect.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Effects/SlamImpactEffect.cs.meta",
+      "sha256": "813e6b5807ad822efc69e031ca86fda8e7b4ac3fec76243b46aeee0fa82c94b6",
+      "normalized_sha256": "813e6b5807ad822efc69e031ca86fda8e7b4ac3fec76243b46aeee0fa82c94b6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Input.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Input.meta",
+      "sha256": "a2badb4238fbf6425ffac0c27cff3c52a5a0722a1701d3cce8f3813b598ef23e",
+      "normalized_sha256": "419ecb9b6531b5523ed00cb631989f46e5da4b722accc7e21ca95f31970171d9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Input/MobileJoystickState.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Input/MobileJoystickState.cs",
+      "sha256": "d3415a4acb14fbaa08281b8e68f6671d0946ea47e982e577356e0d60f4118110",
+      "normalized_sha256": "d3415a4acb14fbaa08281b8e68f6671d0946ea47e982e577356e0d60f4118110"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Input/MobileJoystickState.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Input/MobileJoystickState.cs.meta",
+      "sha256": "9b4a94dad6e6be9fda07ad9633019e3adb73ed5b6bfb59d1e8576dab3783a7be",
+      "normalized_sha256": "9b4a94dad6e6be9fda07ad9633019e3adb73ed5b6bfb59d1e8576dab3783a7be"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Input/PlayerMovementInput.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Input/PlayerMovementInput.cs",
+      "sha256": "fea3f15d91ad3c9656590e24aed265c139492ff37b41ba03d4ceee25ab3f4e56",
+      "normalized_sha256": "fea3f15d91ad3c9656590e24aed265c139492ff37b41ba03d4ceee25ab3f4e56"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/Input/PlayerMovementInput.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/Input/PlayerMovementInput.cs.meta",
+      "sha256": "9c9fcf734c45d98ea02b789f1a199b3aa01d343c6cb32e9c23d555caa9aa758c",
+      "normalized_sha256": "368a35a1170c0e93311be683400f851f2910eced055e611c094985ab2ecffa56"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI.meta",
+      "sha256": "8a2f5fd942a9d888b581dfd5b79352b7f2302f87cd8f9bdd8f225f9166747500",
+      "normalized_sha256": "600b40a5fb7551427b21a4f94aff241bcc5274e8f9d979f3bcf4beaf94fa468b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/AccountSavePanel.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/AccountSavePanel.cs",
+      "sha256": "3187c0341353247e3c3cbbbdefb6bef0f0528dd4d0897a4986ea10d2b3da7370",
+      "normalized_sha256": "3187c0341353247e3c3cbbbdefb6bef0f0528dd4d0897a4986ea10d2b3da7370"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/AccountSavePanel.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/AccountSavePanel.cs.meta",
+      "sha256": "89c287bcf442aeefd676c712b66d69325e8f72f8360d00d9dbe543a22dc4bae6",
+      "normalized_sha256": "89c287bcf442aeefd676c712b66d69325e8f72f8360d00d9dbe543a22dc4bae6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/ActorWalkClip.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/ActorWalkClip.cs",
+      "sha256": "8036559fa298b62b98da680a5a33ed38258c0db48b030c03706b101bee26e89b",
+      "normalized_sha256": "8036559fa298b62b98da680a5a33ed38258c0db48b030c03706b101bee26e89b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/ActorWalkClip.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/ActorWalkClip.cs.meta",
+      "sha256": "444296e7993fc3af4984edf925287eeae0b3c16397a44e0094b9dca0d4c460e7",
+      "normalized_sha256": "6404b1554bdb799e87bef10b2c303cc39f65cee50e5e852c418dbbf153e0f286"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/ActorWalkMotion.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/ActorWalkMotion.cs",
+      "sha256": "2ce08d5c93a510580612d4a3e76e3ab8e2589cf1b02b8aa8402d8ee9ddcbecb1",
+      "normalized_sha256": "2ce08d5c93a510580612d4a3e76e3ab8e2589cf1b02b8aa8402d8ee9ddcbecb1"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/ActorWalkMotion.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/ActorWalkMotion.cs.meta",
+      "sha256": "0560efd48fbc209769c77f59230f78dcbc31a651b4ca2852a2208c2f3d5c86d3",
+      "normalized_sha256": "9916802f3de2701ca2908b7f1de92326f71d44428af904d94149084ca11b4e00"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/CombatPrototypeHud.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/CombatPrototypeHud.cs",
+      "sha256": "ec55bb6ce71311ca89f91d2601c221234631e766fe205cde56c4581b777d06fa",
+      "normalized_sha256": "ec55bb6ce71311ca89f91d2601c221234631e766fe205cde56c4581b777d06fa"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/CombatPrototypeHud.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/CombatPrototypeHud.cs.meta",
+      "sha256": "e5b222b75341f3d1836ffcf7c7da696264a2d0a89f01ee4ea51b7de10d48178f",
+      "normalized_sha256": "b58dfdbf339f0c1b6f5f01716f3f8840538427f48c098b266b1987d3c8f81fa2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/DavidSlamPresentation.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/DavidSlamPresentation.cs",
+      "sha256": "a8c60aaa388307bf6f07ff88d38ef88938edcbb336fcd85ec7cd3e691e805352",
+      "normalized_sha256": "a8c60aaa388307bf6f07ff88d38ef88938edcbb336fcd85ec7cd3e691e805352"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/DavidSlamPresentation.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/DavidSlamPresentation.cs.meta",
+      "sha256": "2f13f284be7ffdf9fec0f352ccd919dad39d4d06359753c884d82679dd08c2b3",
+      "normalized_sha256": "3afa29743f73fd3b8303adf54535548a60eef60a583da115d56ef4dd1a874d6e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/GameTitleScreen.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/GameTitleScreen.cs",
+      "sha256": "b08067528ee1953f4b0a83aea77d02472ba7d4d76f08dbe683515a1f48715501",
+      "normalized_sha256": "b08067528ee1953f4b0a83aea77d02472ba7d4d76f08dbe683515a1f48715501"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/GameTitleScreen.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/GameTitleScreen.cs.meta",
+      "sha256": "f209ee80dc74b3e5c67e672981f33f4760f393040631670d53142f7cbf05f1a1",
+      "normalized_sha256": "f209ee80dc74b3e5c67e672981f33f4760f393040631670d53142f7cbf05f1a1"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeAccountSettings.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeAccountSettings.cs",
+      "sha256": "7a7628ba72201f01f3e3c1f210554d489fef6309ae06d66b19b46122dc416276",
+      "normalized_sha256": "7a7628ba72201f01f3e3c1f210554d489fef6309ae06d66b19b46122dc416276"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeAccountSettings.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeAccountSettings.cs.meta",
+      "sha256": "1fc79e094f5a413e363d825e18f84fd788e5dc0285a2976798225ea689baad69",
+      "normalized_sha256": "1fc79e094f5a413e363d825e18f84fd788e5dc0285a2976798225ea689baad69"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeActorFacing.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeActorFacing.cs",
+      "sha256": "98cbe06408f80de8fed8b563e5f66c879ba2138f7b3fc12010e3a4ca0ffc8883",
+      "normalized_sha256": "98cbe06408f80de8fed8b563e5f66c879ba2138f7b3fc12010e3a4ca0ffc8883"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeActorFacing.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeActorFacing.cs.meta",
+      "sha256": "eea0e79458155525610cc51b419b3846187ec1cb0c94b0c71d82094f61386d72",
+      "normalized_sha256": "eea0e79458155525610cc51b419b3846187ec1cb0c94b0c71d82094f61386d72"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeActorWalk.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeActorWalk.cs",
+      "sha256": "7b21349c3527bbd46f6d618928c773094141e0283a81b234fbedbfbfb25cfffe",
+      "normalized_sha256": "7b21349c3527bbd46f6d618928c773094141e0283a81b234fbedbfbfb25cfffe"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeActorWalk.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeActorWalk.cs.meta",
+      "sha256": "78f4dba7ca51c29b1afc2cf54230b9bf030bd86e60e3fac41758cf0fa3435097",
+      "normalized_sha256": "a4bd986a41d560f6da79cbc54e77c7c43afa1d96e81c552b8b6d19a9ac129fe5"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeAdvancedMenus.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeAdvancedMenus.cs",
+      "sha256": "ddba6e5b9b2c327c72498e62920ecc58846176db296b546cda76d01f331c27d0",
+      "normalized_sha256": "ddba6e5b9b2c327c72498e62920ecc58846176db296b546cda76d01f331c27d0"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeAdvancedMenus.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeAdvancedMenus.cs.meta",
+      "sha256": "553204ad125b882aa824cd57903020f9d09886d560c0748d059d602d93c83b48",
+      "normalized_sha256": "553204ad125b882aa824cd57903020f9d09886d560c0748d059d602d93c83b48"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeChestShopMenu.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeChestShopMenu.cs",
+      "sha256": "4bb96b15a56962ebda31094e937c7967a2c7466139fafef66c3cc9ec2a3324f8",
+      "normalized_sha256": "8263cda48950415a1004b28609d0c6f573c0b3a68d20bd32eeef0ac45ff50c03"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeChestShopMenu.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeChestShopMenu.cs.meta",
+      "sha256": "7cd2f1ba062d6f95669170b300f0cbc49b4af00f0050ecd2ca38e959812add60",
+      "normalized_sha256": "7cd2f1ba062d6f95669170b300f0cbc49b4af00f0050ecd2ca38e959812add60"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeCombatBuildMenu.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeCombatBuildMenu.cs",
+      "sha256": "445caaf9139c1e156b1b64eff8d9535d649143f864e438a4a691bde305912025",
+      "normalized_sha256": "445caaf9139c1e156b1b64eff8d9535d649143f864e438a4a691bde305912025"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeCombatBuildMenu.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeCombatBuildMenu.cs.meta",
+      "sha256": "e32c6db0b81ed761362187b9838cd4aae15bd6917fcf8c360dc4fd89d1d64b72",
+      "normalized_sha256": "e32c6db0b81ed761362187b9838cd4aae15bd6917fcf8c360dc4fd89d1d64b72"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeControlSettings.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeControlSettings.cs",
+      "sha256": "c141b372189514be063b2745e7372970a75bad5c3d231961972bce66bd31eb1a",
+      "normalized_sha256": "c141b372189514be063b2745e7372970a75bad5c3d231961972bce66bd31eb1a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeControlSettings.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeControlSettings.cs.meta",
+      "sha256": "16a946a0f399c7e540cff387e9826c9f93b124ff99ccd7c059b223d838da9fd4",
+      "normalized_sha256": "16a946a0f399c7e540cff387e9826c9f93b124ff99ccd7c059b223d838da9fd4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeCouponMenu.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeCouponMenu.cs",
+      "sha256": "f89c4f88b001b0b4e42b58eb30e7da3bbc43b8e874116b05a854dd736732c431",
+      "normalized_sha256": "f89c4f88b001b0b4e42b58eb30e7da3bbc43b8e874116b05a854dd736732c431"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeCouponMenu.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeCouponMenu.cs.meta",
+      "sha256": "2f8c4d72034b4d1f71c75d4e0081f307fa4440044a811aaec695033d7bedf9ec",
+      "normalized_sha256": "2f8c4d72034b4d1f71c75d4e0081f307fa4440044a811aaec695033d7bedf9ec"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeDungeonMenus.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeDungeonMenus.cs",
+      "sha256": "0252a32102c27aaa5884db0dabff6cd9b1bbe208689e1fe1c5439b7358c6104e",
+      "normalized_sha256": "0252a32102c27aaa5884db0dabff6cd9b1bbe208689e1fe1c5439b7358c6104e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeDungeonMenus.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeDungeonMenus.cs.meta",
+      "sha256": "543480eac8cfaacb986a2661b2d92990032290a7a464a208719e25ca285a9b02",
+      "normalized_sha256": "543480eac8cfaacb986a2661b2d92990032290a7a464a208719e25ca285a9b02"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeEnemyHealthBar.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeEnemyHealthBar.cs",
+      "sha256": "ea753caa917b7262d5af239c20e0346f2d95b92c3d158f9474f6236de3476464",
+      "normalized_sha256": "ea753caa917b7262d5af239c20e0346f2d95b92c3d158f9474f6236de3476464"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeEnemyHealthBar.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeEnemyHealthBar.cs.meta",
+      "sha256": "41ab8003e77f9d41a84aa9f025cc9b10a2b4c972a512e20f344dc5d10cdfdff7",
+      "normalized_sha256": "a264ab789e10707bc1ec7787f796843fda61647f15f943dce43de120251727b7"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeHudIcons.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeHudIcons.cs",
+      "sha256": "6efabc81c03769cf4437566215a28b2920728c4bacf121bff57ccdcb7c6575d9",
+      "normalized_sha256": "6efabc81c03769cf4437566215a28b2920728c4bacf121bff57ccdcb7c6575d9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeHudIcons.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeHudIcons.cs.meta",
+      "sha256": "d53a36f5c3de0c678d908e3090f5b63c962ee11bcec3721908593394db486323",
+      "normalized_sha256": "567f78ca2a3066c9ebdbecb10eb32d8ebe8e225b57401e1fafca872d47af2ab9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeHudTheme.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeHudTheme.cs",
+      "sha256": "7194b7f78f7452e2b6de66421e1b3610c345d02063403b710f6ff0bcc597f635",
+      "normalized_sha256": "be962dccd5efafdfe7afcc088aba4ce284409f4154bc424820a7d44371468ebb"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeHudTheme.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeHudTheme.cs.meta",
+      "sha256": "98faca9acd5c40b9ff298f85889cbb49770eee8e61f5369a186d0a1b7a04bbeb",
+      "normalized_sha256": "98faca9acd5c40b9ff298f85889cbb49770eee8e61f5369a186d0a1b7a04bbeb"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMenuPages.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMenuPages.cs",
+      "sha256": "9e3484671f938d8b34115676716c664f6603c18783e1825fff777a591065b44b",
+      "normalized_sha256": "7fd35c7382f6aee39067b25b2ece9fa14be5b9bf73366404fc74c5c5d3adc246"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMenuPages.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMenuPages.cs.meta",
+      "sha256": "360a0cc26b986bcaa5e8447a0a7ac4179248bb5cd83ed4f0423f10ed67334b72",
+      "normalized_sha256": "0cab3b838eacc8789289c4ae019dc8e81c94bb6e123016d3247ca06462e1d014"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMonochromeHud.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMonochromeHud.cs",
+      "sha256": "efc8821bbe08adff99411e2c68e2b21c0564fd203be342056bc27ae67818af6e",
+      "normalized_sha256": "efc8821bbe08adff99411e2c68e2b21c0564fd203be342056bc27ae67818af6e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMonochromeHud.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMonochromeHud.cs.meta",
+      "sha256": "50865f9ee49c0014bb9ff21eb0ad2f7561987352a77961f3d59517bb29fc94ad",
+      "normalized_sha256": "68503eab16d0067aec2f8bbca01f3d101c900b2dc4e14eb9c067457df4651adf"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMonthlyExamMenu.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMonthlyExamMenu.cs",
+      "sha256": "c60579ae170d72068fd3db2d8a95a83c79aacdac8c9d949288e36bc97909c2f5",
+      "normalized_sha256": "c60579ae170d72068fd3db2d8a95a83c79aacdac8c9d949288e36bc97909c2f5"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMonthlyExamMenu.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeMonthlyExamMenu.cs.meta",
+      "sha256": "f67d1c2e5e0636ff34cec590c1363eba8468b0255c8d6eed93d023460aa09fa7",
+      "normalized_sha256": "f67d1c2e5e0636ff34cec590c1363eba8468b0255c8d6eed93d023460aa09fa7"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgePencilEffectSettings.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgePencilEffectSettings.cs",
+      "sha256": "a897d4da725e9e65c45ce5ff05c8c746256f539bd0b382a94ace9c7061e2dcf4",
+      "normalized_sha256": "a897d4da725e9e65c45ce5ff05c8c746256f539bd0b382a94ace9c7061e2dcf4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgePencilEffectSettings.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgePencilEffectSettings.cs.meta",
+      "sha256": "3ad83adea67f4f0af0fd071651185c4e21844da294ea6ed1f53b23238f48105b",
+      "normalized_sha256": "3ad83adea67f4f0af0fd071651185c4e21844da294ea6ed1f53b23238f48105b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgePriorityDrag.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgePriorityDrag.cs",
+      "sha256": "755af738f7bb5b2c4efb5cd44571b76a43e887751b2645c6f65cff723870e924",
+      "normalized_sha256": "755af738f7bb5b2c4efb5cd44571b76a43e887751b2645c6f65cff723870e924"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgePriorityDrag.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgePriorityDrag.cs.meta",
+      "sha256": "0b2d41f046eb5a24f651ae44f25700d0d21df527eae7b50382d0847ca43a5b16",
+      "normalized_sha256": "cdac696a5756efab2ce9beb51cd2407e984dde1208083b07a95898b209c758f5"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeRaidMenu.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeRaidMenu.cs",
+      "sha256": "a87742be1e5967496a16cd05e8bfe7ee0862196abba16ee9c90e770bfbe5d9e6",
+      "normalized_sha256": "a87742be1e5967496a16cd05e8bfe7ee0862196abba16ee9c90e770bfbe5d9e6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeRaidMenu.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeRaidMenu.cs.meta",
+      "sha256": "b7b8849f2d023b1107a8c82b3637f10f759d75cf008bcef3d3495a54779d5c96",
+      "normalized_sha256": "b7b8849f2d023b1107a8c82b3637f10f759d75cf008bcef3d3495a54779d5c96"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeResponsiveHud.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeResponsiveHud.cs",
+      "sha256": "c9ca06f2cab5bcdc1af02831af6a1081752dbeed358b2f31c336ec7374cee7c4",
+      "normalized_sha256": "c9ca06f2cab5bcdc1af02831af6a1081752dbeed358b2f31c336ec7374cee7c4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeResponsiveHud.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeResponsiveHud.cs.meta",
+      "sha256": "91e32d10803e5694606668c60d41d5d0a584ee051901c8f750cf031761c47c7f",
+      "normalized_sha256": "91e32d10803e5694606668c60d41d5d0a584ee051901c8f750cf031761c47c7f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeRunDamageReport.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeRunDamageReport.cs",
+      "sha256": "0bdbd7c18148b2d52bd3b38d2eedc6d8fe93d17b6d6afdcf9edc7723ab17f78a",
+      "normalized_sha256": "0bdbd7c18148b2d52bd3b38d2eedc6d8fe93d17b6d6afdcf9edc7723ab17f78a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeRunDamageReport.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeRunDamageReport.cs.meta",
+      "sha256": "d28d4cc1d11493e00a3c2467aa31902fdf4735325378ff7e731068182d75951c",
+      "normalized_sha256": "d28d4cc1d11493e00a3c2467aa31902fdf4735325378ff7e731068182d75951c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeScenePresentation.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeScenePresentation.cs",
+      "sha256": "156ce081ae571b860afaecc06ef4acb68bf4cafef1d8796be52ef4453c26c3d8",
+      "normalized_sha256": "156ce081ae571b860afaecc06ef4acb68bf4cafef1d8796be52ef4453c26c3d8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeScenePresentation.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeScenePresentation.cs.meta",
+      "sha256": "e012d24a6b0aeddb98bb0468f65701e632ae179ef9fe580fb173c4781f2900c6",
+      "normalized_sha256": "b2385ef2564b81eed6177f35a101107e8104b60d335200f1a2c8a620d9b64be3"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSharpHitEffects.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSharpHitEffects.cs",
+      "sha256": "abfa9790a886f5d1a338ca82e9085634f2dfc8d39c91f4d45fe1e330ba58e150",
+      "normalized_sha256": "abfa9790a886f5d1a338ca82e9085634f2dfc8d39c91f4d45fe1e330ba58e150"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSharpHitEffects.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSharpHitEffects.cs.meta",
+      "sha256": "74123af2fb390030b2ac7d576890f5a6c7af751cfc87ea37cdcbce599028bb70",
+      "normalized_sha256": "74123af2fb390030b2ac7d576890f5a6c7af751cfc87ea37cdcbce599028bb70"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSharpHitSettings.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSharpHitSettings.cs",
+      "sha256": "bf9788c2c14eb44b9edbf805de165cb8ec40479d355eb7132346ae6e6ba153a2",
+      "normalized_sha256": "bf9788c2c14eb44b9edbf805de165cb8ec40479d355eb7132346ae6e6ba153a2"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSharpHitSettings.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSharpHitSettings.cs.meta",
+      "sha256": "5b9a7b8e1f172f0447d3821f81f1350aefdad657e9d4608351fb7353dc02cded",
+      "normalized_sha256": "5b9a7b8e1f172f0447d3821f81f1350aefdad657e9d4608351fb7353dc02cded"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSpecialExamMenus.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSpecialExamMenus.cs",
+      "sha256": "2f47012dbb7c0d0d279c75797bb452cf8b40b6c01746ae3ee4a711a93a70cad5",
+      "normalized_sha256": "2f47012dbb7c0d0d279c75797bb452cf8b40b6c01746ae3ee4a711a93a70cad5"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSpecialExamMenus.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSpecialExamMenus.cs.meta",
+      "sha256": "c0ad7e20154b74d8c13461ada236eadbd1ffc61b37c4e52b46439a169663cc6d",
+      "normalized_sha256": "c0ad7e20154b74d8c13461ada236eadbd1ffc61b37c4e52b46439a169663cc6d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeStartingLoadoutMenu.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeStartingLoadoutMenu.cs",
+      "sha256": "40ec11b1d0543c5ea62b94892177f3eb56359bb2910b095b6ded242bb2cae144",
+      "normalized_sha256": "40ec11b1d0543c5ea62b94892177f3eb56359bb2910b095b6ded242bb2cae144"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeStartingLoadoutMenu.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeStartingLoadoutMenu.cs.meta",
+      "sha256": "ea3eef4286aa144e926feb30016a4f83546b5a340744cf1c86d0b5aaca642bc1",
+      "normalized_sha256": "ea3eef4286aa144e926feb30016a4f83546b5a340744cf1c86d0b5aaca642bc1"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeStudentThrow.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeStudentThrow.cs",
+      "sha256": "c786a548b178c82462cb762626e9b25343806909a0d843ebf4774759e872e17a",
+      "normalized_sha256": "c786a548b178c82462cb762626e9b25343806909a0d843ebf4774759e872e17a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeStudentThrow.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeStudentThrow.cs.meta",
+      "sha256": "0b374a4071f7ca5f0480e51653ab6df101ab81ef47bd33ca027232b35286a2b3",
+      "normalized_sha256": "89369aae9331012cddd492454a173ef058cdfbf8ea7da4830cdba474357b15e4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSupportIcons.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSupportIcons.cs",
+      "sha256": "c532147426d60d8fdd4df1d3db57a07bb378693858b31a26c6c04f3046fb8981",
+      "normalized_sha256": "dedb0d24d054f74d8b05e746f3684d5c489c444115ad95d117baf70c7528cc1e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSupportIcons.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSupportIcons.cs.meta",
+      "sha256": "b0be7c93cfab9a682a31b2cb6d2eb57c1a946426db6a23dd322e902a96e95536",
+      "normalized_sha256": "b0be7c93cfab9a682a31b2cb6d2eb57c1a946426db6a23dd322e902a96e95536"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSupportMenus.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSupportMenus.cs",
+      "sha256": "ed68ef9dff18671af146f052e7adf4c00ef434614bfbd04df022a73c26aa41c6",
+      "normalized_sha256": "ed68ef9dff18671af146f052e7adf4c00ef434614bfbd04df022a73c26aa41c6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSupportMenus.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeSupportMenus.cs.meta",
+      "sha256": "66d1e8d86ca0670b4963fa8723a33e53e23ff66f5cbedf6644da8e9006f91a14",
+      "normalized_sha256": "66d1e8d86ca0670b4963fa8723a33e53e23ff66f5cbedf6644da8e9006f91a14"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeTestHud.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeTestHud.cs",
+      "sha256": "a2966face7470a08f3716d00aaf7186d2c86a6cd48002d4a47b6c8654bbbd67c",
+      "normalized_sha256": "a2966face7470a08f3716d00aaf7186d2c86a6cd48002d4a47b6c8654bbbd67c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeTestHud.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeTestHud.cs.meta",
+      "sha256": "ba5c8b029330db14ca411b75c21d2f65166939f3f1918efd6b8357939dd20adf",
+      "normalized_sha256": "eddcc4245698cb584eb0634a7f7b6544fa195b751145c0fbd4f1bea6ebe168a7"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeUpgradeArtwork.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeUpgradeArtwork.cs",
+      "sha256": "bbff3b82f56b8236243b10a954f59588acdbeb6597d64fe315db62bd507522ad",
+      "normalized_sha256": "bbff3b82f56b8236243b10a954f59588acdbeb6597d64fe315db62bd507522ad"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeUpgradeArtwork.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeUpgradeArtwork.cs.meta",
+      "sha256": "5134fa273d704b8f7f406a3244234359685a271563baafffb400e524c543dcd8",
+      "normalized_sha256": "4dc7e50e60c860d0f9aebeec4b7b0a355ae7e63f6ce0610d5a68aa79bcfb9967"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeVisualPreferences.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeVisualPreferences.cs",
+      "sha256": "17897352b09c2799f9c1ce4de08ae381053cfc4ed497841f4e5bbda25fedf83d",
+      "normalized_sha256": "17897352b09c2799f9c1ce4de08ae381053cfc4ed497841f4e5bbda25fedf83d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeVisualPreferences.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeVisualPreferences.cs.meta",
+      "sha256": "6777d1677c595200098bb49158d9439108d632582badee4a775e839eeeb6cd9b",
+      "normalized_sha256": "51635d8c1b4893977ed707c161b132b74996f6026286f3653372d18b24c7c2d6"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeWeaponPresentation.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeWeaponPresentation.cs",
+      "sha256": "64c95116e51b3a672d6a356291ccb27b3a2c0a0e2fe507328c76acf6fb3e6ec4",
+      "normalized_sha256": "64c95116e51b3a672d6a356291ccb27b3a2c0a0e2fe507328c76acf6fb3e6ec4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeWeaponPresentation.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/KnowledgeWeaponPresentation.cs.meta",
+      "sha256": "657214d6eb1e94f0b7b604b29d8bfec1c3ca809c38a1ce1212d5504eb361b1d4",
+      "normalized_sha256": "18ed4886f88489dd5e9aa06364a6258f21615a86c3c9ce743cd62a9973361fe9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/MichelangeloEncounterHud.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/MichelangeloEncounterHud.cs",
+      "sha256": "af45166aa9873914911a190fb66904d2646419465ff3c1af235b9661c2f4019b",
+      "normalized_sha256": "af45166aa9873914911a190fb66904d2646419465ff3c1af235b9661c2f4019b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/MichelangeloEncounterHud.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/MichelangeloEncounterHud.cs.meta",
+      "sha256": "737f60287a3bca43fb204deb4c794dc514181323383143d3df56b62f93b481a4",
+      "normalized_sha256": "737f60287a3bca43fb204deb4c794dc514181323383143d3df56b62f93b481a4"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/ResponsiveScreenLayout.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/ResponsiveScreenLayout.cs",
+      "sha256": "bbe43ecb15759f0d19f0a625e9fc96dc11776de26743fd8d7d6380f0e5e95331",
+      "normalized_sha256": "bbe43ecb15759f0d19f0a625e9fc96dc11776de26743fd8d7d6380f0e5e95331"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/ResponsiveScreenLayout.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/ResponsiveScreenLayout.cs.meta",
+      "sha256": "d55b4f1cfb81b61a4d2dcbede95766aa63322ec8dc5d5f33e710e80f2cd26902",
+      "normalized_sha256": "d55b4f1cfb81b61a4d2dcbede95766aa63322ec8dc5d5f33e710e80f2cd26902"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/RunBuildArtworkHud.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/RunBuildArtworkHud.cs",
+      "sha256": "fda5c071c398f1efbd2b1feaabe096bdf3375fa7c399ed3e5f83222f6c9079ea",
+      "normalized_sha256": "fda5c071c398f1efbd2b1feaabe096bdf3375fa7c399ed3e5f83222f6c9079ea"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/RunBuildArtworkHud.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/RunBuildArtworkHud.cs.meta",
+      "sha256": "eee5daf59e55c1b0a3a6383634049811b76f0f6421d7dc55d4bac921f780341f",
+      "normalized_sha256": "eee5daf59e55c1b0a3a6383634049811b76f0f6421d7dc55d4bac921f780341f"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/RunWeaponArtwork.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/RunWeaponArtwork.cs",
+      "sha256": "438db04d1067f986275b168f7a271be05bd2444f0857ce9cf17886ead2a523ad",
+      "normalized_sha256": "c17a86606defa642f6a1055af52dab231d15c40d0c8b4108f1eb24bb1701321d"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/RunWeaponArtwork.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/RunWeaponArtwork.cs.meta",
+      "sha256": "d7cd8a20007d328abb81cabd8b4f62c49f630f2222d563347e1355c7cdeb43fe",
+      "normalized_sha256": "d7cd8a20007d328abb81cabd8b4f62c49f630f2222d563347e1355c7cdeb43fe"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/SchoolStageMapHud.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/SchoolStageMapHud.cs",
+      "sha256": "1a5f2e5935b7427ca3bcc3e95eb8c5d9b341665fac2140b87b20058c53470cf8",
+      "normalized_sha256": "1a5f2e5935b7427ca3bcc3e95eb8c5d9b341665fac2140b87b20058c53470cf8"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/SchoolStageMapHud.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/SchoolStageMapHud.cs.meta",
+      "sha256": "a0d442097b706af6eff3b90b16252e6c126e4a8998c7a6f32f2769d6ffee52ae",
+      "normalized_sha256": "a0d442097b706af6eff3b90b16252e6c126e4a8998c7a6f32f2769d6ffee52ae"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/SurvivalRunProgressionHud.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/SurvivalRunProgressionHud.cs",
+      "sha256": "3c63960d9ef5641dccba6d74f51adc6c1e2933cabffe8b884d4bd522a6118b98",
+      "normalized_sha256": "3c63960d9ef5641dccba6d74f51adc6c1e2933cabffe8b884d4bd522a6118b98"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/SurvivalRunProgressionHud.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/SurvivalRunProgressionHud.cs.meta",
+      "sha256": "b909e7804b03bcb93bc23085fd6c0334f68e422e634d6055d1cd8114d88f551c",
+      "normalized_sha256": "b909e7804b03bcb93bc23085fd6c0334f68e422e634d6055d1cd8114d88f551c"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/SurvivalWaveHud.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/SurvivalWaveHud.cs",
+      "sha256": "09e2a3a8bb2be15319ab11490873c963afde790eb3be0987886b1b07a1d2b437",
+      "normalized_sha256": "09e2a3a8bb2be15319ab11490873c963afde790eb3be0987886b1b07a1d2b437"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/SurvivalWaveHud.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/SurvivalWaveHud.cs.meta",
+      "sha256": "fe7e0c8654adb08c939f0d9c35329466a6f4291c0d562f361b729eab75ad00fc",
+      "normalized_sha256": "a23ae8690683c0e40646fb6a4946a2c3bc06479a0440ae53dfbed76b19b7243b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/TitleScreenArtwork.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/TitleScreenArtwork.cs",
+      "sha256": "958118c01fc4e5ea22e9da7a3b365faace727075f7d9233a1558f766f0ea407e",
+      "normalized_sha256": "958118c01fc4e5ea22e9da7a3b365faace727075f7d9233a1558f766f0ea407e"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/TitleScreenArtwork.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/TitleScreenArtwork.cs.meta",
+      "sha256": "4a2122edea0847f4fda35aee14af1f447862c2ce6e9d6a299d554e8b2ac33bfa",
+      "normalized_sha256": "dc92238073cc95c5695b5d1017f8bee7e761fa2e0abcaf66deac8ed73bbcd7ac"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/WebTrialEntry.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/WebTrialEntry.cs",
+      "sha256": "c8464fc314e097d8973ab0b8db5cea685be3a7cdf792a971bd1b031d913dc9b9",
+      "normalized_sha256": "c8464fc314e097d8973ab0b8db5cea685be3a7cdf792a971bd1b031d913dc9b9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/UI/WebTrialEntry.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/UI/WebTrialEntry.cs.meta",
+      "sha256": "66971cfa52e2a74cb00b2849007f32e2655eb09dbc7df7b14da1d4a16636bc72",
+      "normalized_sha256": "45f39e58504ae265b24d7365c5e3af5ec1face6107227a5e43cf5cecc0378854"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/World.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/World.meta",
+      "sha256": "0bb6a39e99941450e20fd6dc2485b087c91849abd53d4cab62e19f7fe4f2f353",
+      "normalized_sha256": "1e5d16f2c93024253cbb12fafdc9de89d26fb0f5a53a6e861ee86876e5e05006"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/World/EndlessClassroomFloor.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/World/EndlessClassroomFloor.cs",
+      "sha256": "58df9e2448c1568fe4b2ac6479e93eecc06a00c116d4392eea8994edaaf8c790",
+      "normalized_sha256": "58df9e2448c1568fe4b2ac6479e93eecc06a00c116d4392eea8994edaaf8c790"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/World/EndlessClassroomFloor.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/World/EndlessClassroomFloor.cs.meta",
+      "sha256": "ea53aacfcda205f843fb3c9d920a3ef1843bb6fa4cf1b50c6e74ac2e1c1eb18a",
+      "normalized_sha256": "ea53aacfcda205f843fb3c9d920a3ef1843bb6fa4cf1b50c6e74ac2e1c1eb18a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/World/PlayerFollowCamera.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/World/PlayerFollowCamera.cs",
+      "sha256": "52eb7cb5944e0f0f6542580cc2ff5603c529d075fc3b22cf6a7a88da5178bb87",
+      "normalized_sha256": "52eb7cb5944e0f0f6542580cc2ff5603c529d075fc3b22cf6a7a88da5178bb87"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/World/PlayerFollowCamera.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/World/PlayerFollowCamera.cs.meta",
+      "sha256": "c5d7e8d18872228a3e6050b5a64da89b6ad48e08558c5f214089ce45cbbde308",
+      "normalized_sha256": "c5d7e8d18872228a3e6050b5a64da89b6ad48e08558c5f214089ce45cbbde308"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/World/PortraitArenaCamera.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/World/PortraitArenaCamera.cs",
+      "sha256": "338fbf8de055b93534d20587d95e33ad27646ad45ec434b9a4a533a2e408564b",
+      "normalized_sha256": "338fbf8de055b93534d20587d95e33ad27646ad45ec434b9a4a533a2e408564b"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/World/PortraitArenaCamera.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/World/PortraitArenaCamera.cs.meta",
+      "sha256": "ee0cd3d1e4eebca16364d9ae114e718d81c4b0b38e408a81b336286c327bef19",
+      "normalized_sha256": "f6758ebe43f0d2b5292cc8a4bb365740faeeace28aa8283950c6b218e3ede65a"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/World/SchoolStageMapView.cs",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/World/SchoolStageMapView.cs",
+      "sha256": "ed6d4f2ef4b2fdc569059342d0a96e5d37383ff87a53167cdc7b1b5bbfaa49d9",
+      "normalized_sha256": "ed6d4f2ef4b2fdc569059342d0a96e5d37383ff87a53167cdc7b1b5bbfaa49d9"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts/Presentation/World/SchoolStageMapView.cs.meta",
+      "path": "src/StudentRaiser/Assets/Scripts/Presentation/World/SchoolStageMapView.cs.meta",
+      "sha256": "c4c06862ede67cee4429803604ce6931275a8e936f6388648e8bd109e39fe3e2",
+      "normalized_sha256": "c4c06862ede67cee4429803604ce6931275a8e936f6388648e8bd109e39fe3e2"
+    },
+    {
+      "source": "services/game-account-cloudflare/.gitignore",
+      "path": "src/services/game-account-cloudflare/.gitignore",
+      "sha256": "d806cd9b31ea3bfc1bf57fea64e418e3d81ea39ef97467e5fa1a1e7ad14f5acb",
+      "normalized_sha256": "249d133b151070d06cb8be0f10a6d5244a5df3c8491a5b16f7843bb8af44c9f6"
+    },
+    {
+      "source": "services/game-account-cloudflare/migrations/0001_accounts.sql",
+      "path": "src/services/game-account-cloudflare/migrations/0001_accounts.sql",
+      "sha256": "086f688813b228bd1cceeb67524e0cc425a694c45e69ff631db425572e9ffb85",
+      "normalized_sha256": "3d6ba27f5a15ad820ff98630b4b8c94bccf0674628477fd0d81421262bbe1b7c"
+    },
+    {
+      "source": "services/game-account-cloudflare/package-lock.json",
+      "path": "src/services/game-account-cloudflare/package-lock.json",
+      "sha256": "1ad6e04c3a47cc39bcb75d325f262ac987c1abaad077b976545f4fdd1b87cb39",
+      "normalized_sha256": "1ad6e04c3a47cc39bcb75d325f262ac987c1abaad077b976545f4fdd1b87cb39"
+    },
+    {
+      "source": "services/game-account-cloudflare/package.json",
+      "path": "src/services/game-account-cloudflare/package.json",
+      "sha256": "b6e6848efe942d768d0bda764b28bfbdd8d22751fa4e7f4a75ddd2a7cb21d0d1",
+      "normalized_sha256": "b6e6848efe942d768d0bda764b28bfbdd8d22751fa4e7f4a75ddd2a7cb21d0d1"
+    },
+    {
+      "source": "services/game-account-cloudflare/src/worker.mjs",
+      "path": "src/services/game-account-cloudflare/src/worker.mjs",
+      "sha256": "af789bbc963b3911b974bf2b927407464f4b4c197e41a7232ff7aad17d5e6136",
+      "normalized_sha256": "af789bbc963b3911b974bf2b927407464f4b4c197e41a7232ff7aad17d5e6136"
+    },
+    {
+      "source": "services/game-account-cloudflare/tests/runtime.test.mjs",
+      "path": "src/services/game-account-cloudflare/tests/runtime.test.mjs",
+      "sha256": "7a43caa678fcbe71e3d02e8dd7cc7330c6e103840e0c7eee052fd309585bac70",
+      "normalized_sha256": "7a43caa678fcbe71e3d02e8dd7cc7330c6e103840e0c7eee052fd309585bac70"
+    },
+    {
+      "source": "services/game-account-cloudflare/tests/worker.test.mjs",
+      "path": "src/services/game-account-cloudflare/tests/worker.test.mjs",
+      "sha256": "84a04de9e846fb3a1abae35217b417520524301c10293a15449f6f92adef887d",
+      "normalized_sha256": "84a04de9e846fb3a1abae35217b417520524301c10293a15449f6f92adef887d"
+    },
+    {
+      "source": "services/game-account/.dockerignore",
+      "path": "src/services/game-account/.dockerignore",
+      "sha256": "2a16494fcd068627303f9fbcd12d8dc0c174e0a80269941ba21630cb60cdddba",
+      "normalized_sha256": "2c09cb22c15f624462f5f35b3e640accee6e7145ebb3da1a204a83108e331592"
+    },
+    {
+      "source": "services/game-account/.env.example",
+      "path": "src/services/game-account/.env.example",
+      "sha256": "dedeefec36191f009eb15d8b7b5041e10f8c7401b13ed923711c3f19751df44a",
+      "normalized_sha256": "eaff87884bdda9b854bd11aee7099f34e859b08c0027b8ef729f9dad65453d36"
+    },
+    {
+      "source": "services/game-account/.gitignore",
+      "path": "src/services/game-account/.gitignore",
+      "sha256": "4e95620fcdfbd1829ca32f68b53ec45923bce941ed8f17002942bdd021a25043",
+      "normalized_sha256": "7c85cff4b6ad6d9320451e573fc2fa74798cffacbb5e0c2d7c7728ac0f717f37"
+    },
+    {
+      "source": "services/game-account/Caddyfile.example",
+      "path": "src/services/game-account/Caddyfile.example",
+      "sha256": "3b60be592200aceb4902617c6cc9dd0848296d76a4c04fc8a0780166915bfe60",
+      "normalized_sha256": "977178948c94d306ab923715e315b54f287a14f00c60a7d8a59133dae96f9ad1"
+    },
+    {
+      "source": "services/game-account/Dockerfile",
+      "path": "src/services/game-account/Dockerfile",
+      "sha256": "5d4fbdb5f84e245e640424f9eff93388301ff48e5cc8eedc2a89140e975315ee",
+      "normalized_sha256": "d91c2011a123e33fed32814de83b185e5259afeefd4a647451b2eff58e980712"
+    },
+    {
+      "source": "services/game-account/compose.example.yml",
+      "path": "src/services/game-account/compose.example.yml",
+      "sha256": "2235b3aa3a68699af8f2f6ff71ef76ab444dd1d86770dd6641326d31ed2151c1",
+      "normalized_sha256": "809e87ad2b8fcf7c920ce3e2fabf3bb98757c54ac52f3bba39db5a25fb77bed3"
+    },
+    {
+      "source": "services/game-account/coupons.mjs",
+      "path": "src/services/game-account/coupons.mjs",
+      "sha256": "2278c6cf6a3724900b892702f7f45f4faf6fa3eaf4f54bc8acef915bbb1caed7",
+      "normalized_sha256": "2278c6cf6a3724900b892702f7f45f4faf6fa3eaf4f54bc8acef915bbb1caed7"
+    },
+    {
+      "source": "services/game-account/package.json",
+      "path": "src/services/game-account/package.json",
+      "sha256": "1213337862e1455aff011ac658d8cde87718c30ad501a444c14b109a6e075b64",
+      "normalized_sha256": "1213337862e1455aff011ac658d8cde87718c30ad501a444c14b109a6e075b64"
+    },
+    {
+      "source": "services/game-account/server.mjs",
+      "path": "src/services/game-account/server.mjs",
+      "sha256": "4a0e0f26c7a5ecb7503a6ae052287b4f8d5a9304fc48c127a8a4d2385649d080",
+      "normalized_sha256": "4a0e0f26c7a5ecb7503a6ae052287b4f8d5a9304fc48c127a8a4d2385649d080"
+    },
+    {
+      "source": "services/game-account/tests/coupons.test.mjs",
+      "path": "src/services/game-account/tests/coupons.test.mjs",
+      "sha256": "4485c8ea8a9ac2992a21782dcf7e9f948492949ed7008ede19ac8f0040b04143",
+      "normalized_sha256": "4485c8ea8a9ac2992a21782dcf7e9f948492949ed7008ede19ac8f0040b04143"
+    },
+    {
+      "source": "services/game-account/tests/server.test.mjs",
+      "path": "src/services/game-account/tests/server.test.mjs",
+      "sha256": "93aba85988e19c1ba54d2f80edcef32319e4004bf66f0504b3901df96a31089d",
+      "normalized_sha256": "93aba85988e19c1ba54d2f80edcef32319e4004bf66f0504b3901df96a31089d"
+    },
+    {
+      "source": "services/game-account/tests/web-bridge.test.mjs",
+      "path": "src/services/game-account/tests/web-bridge.test.mjs",
+      "sha256": "3afc0403c50be8642b950409acde4a6a742c41a47c2d08866171ce803c09c920",
+      "normalized_sha256": "3afc0403c50be8642b950409acde4a6a742c41a47c2d08866171ce803c09c920"
+    },
+    {
+      "source": "StudentRaiser/Assets/Scripts.meta",
+      "path": "src/StudentRaiser/Assets/Scripts.meta",
+      "sha256": "0b13e8f5604e965d313bb5f1fcfe9af80735280a2cfe538a6875607a0b54ac62",
+      "normalized_sha256": "0b13e8f5604e965d313bb5f1fcfe9af80735280a2cfe538a6875607a0b54ac62"
+    },
+    {
+      "source": "StudentRaiser/Assets/Editor.meta",
+      "path": "src/StudentRaiser/Assets/Editor.meta",
+      "sha256": "e6293de565dc8f1133f09afa0108bf93fff6148670ec2cc16067b5ef3b68d5e7",
+      "normalized_sha256": "e6293de565dc8f1133f09afa0108bf93fff6148670ec2cc16067b5ef3b68d5e7"
+    },
+    {
+      "source": "StudentRaiser/Assets/Plugins.meta",
+      "path": "src/StudentRaiser/Assets/Plugins.meta",
+      "sha256": "6ff38d782c9b417296d4ac60d6bb088751d07b3bb1871bab78b93d9ebddcaf06",
+      "normalized_sha256": "6ff38d782c9b417296d4ac60d6bb088751d07b3bb1871bab78b93d9ebddcaf06"
+    },
+    {
+      "source": "StudentRaiser/Packages/manifest.json",
+      "path": "src/StudentRaiser/Packages/manifest.json",
+      "sha256": "da29cdad6d97db72dfb0f75e4895016a63958a8b35cbd635858d9bb277ec62a0",
+      "normalized_sha256": "da29cdad6d97db72dfb0f75e4895016a63958a8b35cbd635858d9bb277ec62a0"
+    },
+    {
+      "source": "StudentRaiser/Packages/packages-lock.json",
+      "path": "src/StudentRaiser/Packages/packages-lock.json",
+      "sha256": "37902e83dc2cb2f805dd41931eb30330d506ee2a8c6fd5b0267612e1db9d99ab",
+      "normalized_sha256": "37902e83dc2cb2f805dd41931eb30330d506ee2a8c6fd5b0267612e1db9d99ab"
+    },
+    {
+      "source": "StudentRaiser/ProjectSettings/ProjectVersion.txt",
+      "path": "src/StudentRaiser/ProjectSettings/ProjectVersion.txt",
+      "sha256": "1eac9aed61309ea22f15b0324e5a6e73f2e45db08c90deb7ae4495a25f454664",
+      "normalized_sha256": "1eac9aed61309ea22f15b0324e5a6e73f2e45db08c90deb7ae4495a25f454664"
+    },
+    {
+      "source": "tools/tests/PriorityOrderTests.cs",
+      "path": "tests/PriorityOrderTests.cs",
+      "sha256": "729e5ae190a971880b529639d61ddabcec2935aedafd8b9e238c39a2415022b1",
+      "normalized_sha256": "729e5ae190a971880b529639d61ddabcec2935aedafd8b9e238c39a2415022b1"
+    },
+    {
+      "source": "tools/tests/AccountSyncPolicyTests.cs",
+      "path": "tests/AccountSyncPolicyTests.cs",
+      "sha256": "f37562c62c9e89cbd8ea0884119d58333966cfec26dda7d4d5e08a3ded11fed6",
+      "normalized_sha256": "f37562c62c9e89cbd8ea0884119d58333966cfec26dda7d4d5e08a3ded11fed6"
+    },
+    {
+      "source": "outputs/presentation-20261112/발표자료_보완본/images/title-screen.png",
+      "path": "media/images/title-screen.png",
+      "sha256": "02d63032b394eacce309f71adf0a70562d73e37a50774fa9fd898740d2e03a9c",
+      "normalized_sha256": "02d63032b394eacce309f71adf0a70562d73e37a50774fa9fd898740d2e03a9c"
+    },
+    {
+      "source": "outputs/presentation-20261112/발표자료_보완본/images/current-ui.png",
+      "path": "media/images/current-ui.png",
+      "sha256": "96f2765a21f00f77180bb3477c251bf178079f2d9a4ab7f05489e7b2aed9dd2b",
+      "normalized_sha256": "96f2765a21f00f77180bb3477c251bf178079f2d9a4ab7f05489e7b2aed9dd2b"
+    },
+    {
+      "source": "outputs/presentation-20261112/발표자료_보완본/images/early-ui.png",
+      "path": "media/images/early-ui.png",
+      "sha256": "034516884999a0d570719d0d24ccf60344bf4ac410d49387d2a0879f6cd18afb",
+      "normalized_sha256": "034516884999a0d570719d0d24ccf60344bf4ac410d49387d2a0879f6cd18afb"
+    },
+    {
+      "source": "outputs/presentation-20261112/발표자료_보완본/images/middle-ui.png",
+      "path": "media/images/middle-ui.png",
+      "sha256": "8fe581fea63704cea421e3882dcdb70940b6bcd66b7b783f9cae4f5a07cc3827",
+      "normalized_sha256": "8fe581fea63704cea421e3882dcdb70940b6bcd66b7b783f9cae4f5a07cc3827"
+    },
+    {
+      "source": "outputs/presentation-20261112/발표자료_보완본/images/sketch-display.jpg",
+      "path": "media/images/sketch-display.jpg",
+      "sha256": "eac1084a0b050b702c93c84815ffa423a49a82f34eff53e43c5751c182f3d8e6",
+      "normalized_sha256": "eac1084a0b050b702c93c84815ffa423a49a82f34eff53e43c5751c182f3d8e6"
+    },
+    {
+      "source": "outputs/presentation-20261112/발표자료_보완본/images/student-throw-frames.png",
+      "path": "media/images/student-throw-frames.png",
+      "sha256": "4c0a209516d07cc568c68659af4cb073130acfd5e0123080c5c8781672124834",
+      "normalized_sha256": "4c0a209516d07cc568c68659af4cb073130acfd5e0123080c5c8781672124834"
+    },
+    {
+      "source": "outputs/presentation-20261112/발표자료_보완본/images/recipe-examples-four.png",
+      "path": "media/images/recipe-examples-four.png",
+      "sha256": "5e4792b45794984c62426fa8475f366582ef8477dfab256a662b4d51682d02d2",
+      "normalized_sha256": "5e4792b45794984c62426fa8475f366582ef8477dfab256a662b4d51682d02d2"
+    },
+    {
+      "source": "outputs/presentation-20261112/발표자료_보완본/images/priority-before.jpg",
+      "path": "media/images/priority-before.jpg",
+      "sha256": "a21e8664f48e1a87bc092d81ad259087d508066f2e03c2c54b5898c56796c2f3",
+      "normalized_sha256": "a21e8664f48e1a87bc092d81ad259087d508066f2e03c2c54b5898c56796c2f3"
+    },
+    {
+      "source": "outputs/presentation-20261112/발표자료_보완본/images/priority-after.jpg",
+      "path": "media/images/priority-after.jpg",
+      "sha256": "374a633db873ca7ec73980fd326528b54e3a5d151919b8f30d5eb4e0a488142c",
+      "normalized_sha256": "374a633db873ca7ec73980fd326528b54e3a5d151919b8f30d5eb4e0a488142c"
+    },
+    {
+      "source": "docs/test-results/priority-drag-20261112/rules-checks.txt",
+      "path": "docs/evidence/priority-rules.txt",
+      "sha256": "cab4335aeabdfe3d40b2ad1a95f94f5c2993541bd70899099f1b33f3c22de7d0",
+      "normalized_sha256": "fbce8ddce8f394f91e242b62417a9e76e08c304af477d39fa1e67de64f7a8490"
+    },
+    {
+      "source": "docs/test-results/title-layers-motion-v2-20261113/checks-3e6f0ee9.txt",
+      "path": "docs/evidence/title-motion.txt",
+      "sha256": "fd1fb84e1f727ae7a54d8e258f3586db20c053e9f31fd41da2bbbf4a7867566b",
+      "normalized_sha256": "6156b301e47603af5089d5e86fdc34d9bf538856d5f794cdc5db56c5ff6d732a"
+    },
+    {
+      "source": "docs/test-results/title-layers-motion-v2-20261113/pixel-checks.json",
+      "path": "docs/evidence/title-pixels.json",
+      "sha256": "8789367ac792888ea8503b587d89cb9fd6d8ade1dfda3be8dd82bb53fbba4154",
+      "normalized_sha256": "6464bbdd74b801d3600f575859049771e5a2f87f4b303c338d391f2e350341b1"
+    },
+    {
+      "source": "docs/test-results/account-auto-login-20261113/policy.txt",
+      "path": "docs/evidence/account-policy.txt",
+      "sha256": "00c11208a22313f28879baa237804c7509f5ba3b5b7b47f380fb58608c949b48",
+      "normalized_sha256": "54116a747dc7ef30d3258fcd6dcb5fe6f17eab1470979454938ad56843441c76"
+    },
+    {
+      "source": "docs/test-results/account-auto-login-20261113/checks.txt",
+      "path": "docs/evidence/account-persistence.txt",
+      "sha256": "263c96b869be273d5078982cddd5236282b2392e49edd228c5733847a24665b4",
+      "normalized_sha256": "bfe9faf713ad459a379e73d327170957c3cc85b71aaabe5b28a28b6193b6abd8"
+    }
+  ]
+}

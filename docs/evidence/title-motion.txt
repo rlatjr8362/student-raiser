@@ -1,0 +1,10 @@
+PASS: Title waits with paused gameplay
+PASS: Fractional geometry enabled
+PASS: All 11 moving subjects, fixed student, room and UI loaded
+PASS: Each boss, miniboss, book and button moved independently
+PASS: Start button moves in subpixel steps without jumps
+PASS: Motion does not advance combat or start intro
+Static transforms unchanged across 457 sampled frames
+Median frame ms=16.67; p95 frame ms=16.81; max button step pixels=0.1167
+PASS: Wide-layout button stays on screen
+PASS: Start hides all title layers immediately and opens exactly one intro

@@ -1,0 +1,26 @@
+PASS: 29 persistence checks; namespace=
+PASS: 34 persistence checks; namespace=AndroidFresh20261111.
+PASS: 29 persistence checks; namespace=RunBuildQA20261111.account-isolation.
+PASS: Assembly-CSharp Editor: 143 scripts compile with Unity 6000.6.8f1 references.
+PASS: Assembly-CSharp Android: 143 scripts compile with Unity 6000.6.8f1 references.
+PASS: Assembly-CSharp WebGL: 143 scripts compile with Unity 6000.6.8f1 references.
+PASS: Assembly-CSharp-Editor Editor: 25 scripts compile with Unity 6000.6.8f1 references.
+✔ unconfigured providers stay unavailable; production requires HTTPS and exact origins (144.7966ms)
+✔ all three providers produce stable, isolated accounts and one-time app sessions (99.0304ms)
+✔ state, browser binding, provider binding, cancellation, bad tokens and callback replay are enforced (39.4116ms)
+✔ cloud saves require authentication, isolate users and reject stale concurrent writes (41.0412ms)
+✔ archive validation rejects corruption, future envelopes, token injection, duplicate and wrong typed keys (2.0142ms)
+✔ CORS is exact, failures do not leak secrets, login and sessions expire (26.9628ms)
+✔ SQLite keeps progress and accounts across service instances (62.7381ms)
+✔ web bridge keeps progress at a stable origin key, rotates backups and keeps sessions separate (33.4774ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 781.8192
+PASS: archive supports gameplay schema 13 and all 15 current gameplay/settings keys.
+PASS: Android Keystore plugin compiles with the installed Android SDK.
+Limits: no real provider credentials, live OAuth, APK installation, browser-device or shared Unity UI test.

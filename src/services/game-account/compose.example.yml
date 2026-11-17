@@ -1,0 +1,29 @@
+# Use on the operator's server after setting DNS and private .env values.
+services:
+  account:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      DATABASE_PATH: /data/accounts.sqlite
+    volumes:
+      - account_data:/data
+  https:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      ACCOUNT_DOMAIN: ${ACCOUNT_DOMAIN}
+    volumes:
+      - ./Caddyfile.example:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - account
+volumes:
+  account_data:
+  caddy_data:
+  caddy_config:

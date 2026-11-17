@@ -1,0 +1,34 @@
+{
+  "ceiling": {
+    "changed": false,
+    "max_channel_difference": 0
+  },
+  "left_window": {
+    "changed": false,
+    "max_channel_difference": 0
+  },
+  "lower_floor": {
+    "changed": false,
+    "max_channel_difference": 0
+  },
+  "student_face": {
+    "changed": false,
+    "max_channel_difference": 0
+  },
+  "magic_book": {
+    "changed": true,
+    "max_channel_difference": 206
+  },
+  "marble_boss_head": {
+    "changed": true,
+    "max_channel_difference": 234
+  },
+  "scientist_head": {
+    "changed": true,
+    "max_channel_difference": 217
+  },
+  "miniboss_row": {
+    "changed": true,
+    "max_channel_difference": 196
+  }
+}
